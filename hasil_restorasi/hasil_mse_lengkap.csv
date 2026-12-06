@@ -1,0 +1,961 @@
+citra_id,citra,noise,level,filter,window,mse_noisy,mse_restored,penurunan_mse_pct
+1,citra_01,Gaussian,Rendah,Median,3x3,99.8886,65.2472,34.6800
+1,citra_01,Gaussian,Rendah,Maksimum,3x3,99.8886,603.2424,-503.9153
+1,citra_01,Gaussian,Rendah,Minimum,3x3,99.8886,616.8187,-517.5067
+1,citra_01,Gaussian,Rendah,Wiener,3x3,99.8886,35.3223,64.6383
+1,citra_01,Gaussian,Rendah,Median,5x5,99.8886,91.2698,8.6284
+1,citra_01,Gaussian,Rendah,Maksimum,5x5,99.8886,1163.5540,-1064.8518
+1,citra_01,Gaussian,Rendah,Minimum,5x5,99.8886,1223.3057,-1124.6702
+1,citra_01,Gaussian,Rendah,Wiener,5x5,99.8886,42.9477,57.0044
+1,citra_01,Gaussian,Sedang,Median,3x3,617.2147,160.8792,73.9346
+1,citra_01,Gaussian,Sedang,Maksimum,3x3,617.2147,1957.6379,-217.1729
+1,citra_01,Gaussian,Sedang,Minimum,3x3,617.2147,1905.3936,-208.7084
+1,citra_01,Gaussian,Sedang,Wiener,3x3,617.2147,137.4834,77.7252
+1,citra_01,Gaussian,Sedang,Median,5x5,617.2147,134.2404,78.2506
+1,citra_01,Gaussian,Sedang,Maksimum,5x5,617.2147,3390.7926,-449.3700
+1,citra_01,Gaussian,Sedang,Minimum,5x5,617.2147,3293.8143,-433.6578
+1,citra_01,Gaussian,Sedang,Wiener,5x5,617.2147,103.0567,83.3029
+1,citra_01,Gaussian,Tinggi,Median,3x3,1884.6510,397.1060,78.9295
+1,citra_01,Gaussian,Tinggi,Maksimum,3x3,1884.6510,5143.8562,-172.9341
+1,citra_01,Gaussian,Tinggi,Minimum,3x3,1884.6510,4839.9910,-156.8110
+1,citra_01,Gaussian,Tinggi,Wiener,3x3,1884.6510,372.4049,80.2401
+1,citra_01,Gaussian,Tinggi,Median,5x5,1884.6510,227.4950,87.9291
+1,citra_01,Gaussian,Tinggi,Maksimum,5x5,1884.6510,8158.0324,-332.8670
+1,citra_01,Gaussian,Tinggi,Minimum,5x5,1884.6510,7668.2012,-306.8764
+1,citra_01,Gaussian,Tinggi,Wiener,5x5,1884.6510,211.5891,88.7730
+1,citra_01,Salt & Pepper,Rendah,Median,3x3,367.2145,46.3259,87.3845
+1,citra_01,Salt & Pepper,Rendah,Maksimum,3x3,367.2145,1891.5452,-415.1064
+1,citra_01,Salt & Pepper,Rendah,Minimum,3x3,367.2145,1907.9172,-419.5648
+1,citra_01,Salt & Pepper,Rendah,Wiener,3x3,367.2145,287.7131,21.6498
+1,citra_01,Salt & Pepper,Rendah,Median,5x5,367.2145,82.4456,77.5484
+1,citra_01,Salt & Pepper,Rendah,Maksimum,5x5,367.2145,4611.0038,-1155.6706
+1,citra_01,Salt & Pepper,Rendah,Minimum,5x5,367.2145,4675.4476,-1173.2199
+1,citra_01,Salt & Pepper,Rendah,Wiener,5x5,367.2145,183.2727,50.0911
+1,citra_01,Salt & Pepper,Sedang,Median,3x3,1114.1652,50.6361,95.4552
+1,citra_01,Salt & Pepper,Sedang,Maksimum,3x3,1114.1652,4675.9955,-319.6860
+1,citra_01,Salt & Pepper,Sedang,Minimum,3x3,1114.1652,4688.9495,-320.8487
+1,citra_01,Salt & Pepper,Sedang,Wiener,3x3,1114.1652,570.4662,48.7988
+1,citra_01,Salt & Pepper,Sedang,Median,5x5,1114.1652,84.6394,92.4033
+1,citra_01,Salt & Pepper,Sedang,Maksimum,5x5,1114.1652,10110.8688,-807.4838
+1,citra_01,Salt & Pepper,Sedang,Minimum,5x5,1114.1652,10182.0253,-813.8704
+1,citra_01,Salt & Pepper,Sedang,Wiener,5x5,1114.1652,305.0340,72.6222
+1,citra_01,Salt & Pepper,Tinggi,Median,3x3,2189.5971,61.0266,97.2129
+1,citra_01,Salt & Pepper,Tinggi,Maksimum,3x3,2189.5971,8019.5884,-266.2586
+1,citra_01,Salt & Pepper,Tinggi,Minimum,3x3,2189.5971,7948.3391,-263.0046
+1,citra_01,Salt & Pepper,Tinggi,Wiener,3x3,2189.5971,790.5250,63.8963
+1,citra_01,Salt & Pepper,Tinggi,Median,5x5,2189.5971,88.3163,95.9665
+1,citra_01,Salt & Pepper,Tinggi,Maksimum,5x5,2189.5971,14580.5096,-565.8992
+1,citra_01,Salt & Pepper,Tinggi,Minimum,5x5,2189.5971,14563.5598,-565.1251
+1,citra_01,Salt & Pepper,Tinggi,Wiener,5x5,2189.5971,412.4715,81.1622
+1,citra_01,Poisson,Rendah,Median,3x3,162.8954,76.7420,52.8888
+1,citra_01,Poisson,Rendah,Maksimum,3x3,162.8954,802.8982,-392.8918
+1,citra_01,Poisson,Rendah,Minimum,3x3,162.8954,739.2220,-353.8016
+1,citra_01,Poisson,Rendah,Wiener,3x3,162.8954,49.2342,69.7756
+1,citra_01,Poisson,Rendah,Median,5x5,162.8954,96.2536,40.9108
+1,citra_01,Poisson,Rendah,Maksimum,5x5,162.8954,1531.4514,-840.1440
+1,citra_01,Poisson,Rendah,Minimum,5x5,162.8954,1381.4196,-748.0408
+1,citra_01,Poisson,Rendah,Wiener,5x5,162.8954,53.0774,67.4163
+1,citra_01,Poisson,Sedang,Median,3x3,648.9099,166.1500,74.3955
+1,citra_01,Poisson,Sedang,Maksimum,3x3,648.9099,2194.2972,-238.1513
+1,citra_01,Poisson,Sedang,Minimum,3x3,648.9099,1834.6823,-182.7330
+1,citra_01,Poisson,Sedang,Wiener,3x3,648.9099,159.1323,75.4770
+1,citra_01,Poisson,Sedang,Median,5x5,648.9099,136.8070,78.9174
+1,citra_01,Poisson,Sedang,Maksimum,5x5,648.9099,3891.0659,-499.6311
+1,citra_01,Poisson,Sedang,Minimum,5x5,648.9099,3060.0918,-371.5742
+1,citra_01,Poisson,Sedang,Wiener,5x5,648.9099,114.9224,82.2899
+1,citra_01,Poisson,Tinggi,Median,3x3,1994.4773,451.2796,77.3735
+1,citra_01,Poisson,Tinggi,Maksimum,3x3,1994.4773,5402.8005,-170.8880
+1,citra_01,Poisson,Tinggi,Minimum,3x3,1994.4773,4879.4354,-144.6473
+1,citra_01,Poisson,Tinggi,Wiener,3x3,1994.4773,425.2343,78.6794
+1,citra_01,Poisson,Tinggi,Median,5x5,1994.4773,268.0517,86.5603
+1,citra_01,Poisson,Tinggi,Maksimum,5x5,1994.4773,8473.6384,-324.8551
+1,citra_01,Poisson,Tinggi,Minimum,5x5,1994.4773,7484.4707,-275.2597
+1,citra_01,Poisson,Tinggi,Wiener,5x5,1994.4773,249.0759,87.5117
+1,citra_01,Speckle,Rendah,Median,3x3,185.4571,80.4670,56.6115
+1,citra_01,Speckle,Rendah,Maksimum,3x3,185.4571,860.3387,-363.9018
+1,citra_01,Speckle,Rendah,Minimum,3x3,185.4571,795.3941,-328.8831
+1,citra_01,Speckle,Rendah,Wiener,3x3,185.4571,57.1845,69.1657
+1,citra_01,Speckle,Rendah,Median,5x5,185.4571,97.3382,47.5145
+1,citra_01,Speckle,Rendah,Maksimum,5x5,185.4571,1638.9111,-783.7145
+1,citra_01,Speckle,Rendah,Minimum,5x5,185.4571,1448.1966,-680.8797
+1,citra_01,Speckle,Rendah,Wiener,5x5,185.4571,57.5327,68.9779
+1,citra_01,Speckle,Sedang,Median,3x3,911.5890,210.9912,76.8546
+1,citra_01,Speckle,Sedang,Maksimum,3x3,911.5890,2705.1986,-196.7564
+1,citra_01,Speckle,Sedang,Minimum,3x3,911.5890,2633.4713,-188.8880
+1,citra_01,Speckle,Sedang,Wiener,3x3,911.5890,246.5890,72.9495
+1,citra_01,Speckle,Sedang,Median,5x5,911.5890,153.4217,83.1699
+1,citra_01,Speckle,Sedang,Maksimum,5x5,911.5890,4652.8953,-410.4159
+1,citra_01,Speckle,Sedang,Minimum,5x5,911.5890,4309.6338,-372.7606
+1,citra_01,Speckle,Sedang,Wiener,5x5,911.5890,171.3600,81.2021
+1,citra_01,Speckle,Tinggi,Median,3x3,2442.6229,519.7243,78.7227
+1,citra_01,Speckle,Tinggi,Maksimum,3x3,2442.6229,5401.2836,-121.1264
+1,citra_01,Speckle,Tinggi,Minimum,3x3,2442.6229,7023.3969,-187.5350
+1,citra_01,Speckle,Tinggi,Wiener,3x3,2442.6229,599.8456,75.4426
+1,citra_01,Speckle,Tinggi,Median,5x5,2442.6229,276.8687,88.6651
+1,citra_01,Speckle,Tinggi,Maksimum,5x5,2442.6229,8110.6370,-232.0462
+1,citra_01,Speckle,Tinggi,Minimum,5x5,2442.6229,11007.6648,-350.6494
+1,citra_01,Speckle,Tinggi,Wiener,5x5,2442.6229,372.0018,84.7704
+2,citra_02,Gaussian,Rendah,Median,3x3,97.6327,188.3713,-92.9388
+2,citra_02,Gaussian,Rendah,Maksimum,3x3,97.6327,2178.6191,-2131.4448
+2,citra_02,Gaussian,Rendah,Minimum,3x3,97.6327,1931.7132,-1878.5521
+2,citra_02,Gaussian,Rendah,Wiener,3x3,97.6327,123.6036,-26.6006
+2,citra_02,Gaussian,Rendah,Median,5x5,97.6327,489.4092,-401.2761
+2,citra_02,Gaussian,Rendah,Maksimum,5x5,97.6327,4724.6932,-4739.2543
+2,citra_02,Gaussian,Rendah,Minimum,5x5,97.6327,3686.0226,-3675.3988
+2,citra_02,Gaussian,Rendah,Wiener,5x5,97.6327,230.4408,-136.0284
+2,citra_02,Gaussian,Sedang,Median,3x3,547.6206,310.2899,43.3385
+2,citra_02,Gaussian,Sedang,Maksimum,3x3,547.6206,3453.6313,-530.6614
+2,citra_02,Gaussian,Sedang,Minimum,3x3,547.6206,2840.7191,-418.7386
+2,citra_02,Gaussian,Sedang,Wiener,3x3,547.6206,234.0325,57.2637
+2,citra_02,Gaussian,Sedang,Median,5x5,547.6206,545.1517,0.4508
+2,citra_02,Gaussian,Sedang,Maksimum,5x5,547.6206,6926.9959,-1164.9262
+2,citra_02,Gaussian,Sedang,Minimum,5x5,547.6206,5075.0798,-826.7511
+2,citra_02,Gaussian,Sedang,Wiener,5x5,547.6206,331.6880,39.4311
+2,citra_02,Gaussian,Tinggi,Median,3x3,1532.4005,562.5166,63.2918
+2,citra_02,Gaussian,Tinggi,Maksimum,3x3,1532.4005,6229.2236,-306.5010
+2,citra_02,Gaussian,Tinggi,Minimum,3x3,1532.4005,4414.1290,-188.0532
+2,citra_02,Gaussian,Tinggi,Wiener,3x3,1532.4005,474.6470,69.0259
+2,citra_02,Gaussian,Tinggi,Median,5x5,1532.4005,672.9168,56.0874
+2,citra_02,Gaussian,Tinggi,Maksimum,5x5,1532.4005,11151.1681,-627.6928
+2,citra_02,Gaussian,Tinggi,Minimum,5x5,1532.4005,7043.8879,-359.6636
+2,citra_02,Gaussian,Tinggi,Wiener,5x5,1532.4005,525.5209,65.7060
+2,citra_02,Salt & Pepper,Rendah,Median,3x3,461.7812,168.8334,63.4387
+2,citra_02,Salt & Pepper,Rendah,Maksimum,3x3,461.7812,4366.3452,-845.5441
+2,citra_02,Salt & Pepper,Rendah,Minimum,3x3,461.7812,2857.2179,-518.7384
+2,citra_02,Salt & Pepper,Rendah,Wiener,3x3,461.7812,432.7287,6.2914
+2,citra_02,Salt & Pepper,Rendah,Median,5x5,461.7812,485.3393,-5.1016
+2,citra_02,Salt & Pepper,Rendah,Maksimum,5x5,461.7812,10004.9960,-2066.6096
+2,citra_02,Salt & Pepper,Rendah,Minimum,5x5,461.7812,5842.9990,-1165.3176
+2,citra_02,Salt & Pepper,Rendah,Wiener,5x5,461.7812,373.1603,19.1911
+2,citra_02,Salt & Pepper,Sedang,Median,3x3,1386.8269,193.2736,86.0636
+2,citra_02,Salt & Pepper,Sedang,Maksimum,3x3,1386.8269,8850.1130,-538.1556
+2,citra_02,Salt & Pepper,Sedang,Minimum,3x3,1386.8269,4853.0727,-249.9408
+2,citra_02,Salt & Pepper,Sedang,Wiener,3x3,1386.8269,854.4294,38.3896
+2,citra_02,Salt & Pepper,Sedang,Median,5x5,1386.8269,502.1281,63.7930
+2,citra_02,Salt & Pepper,Sedang,Maksimum,5x5,1386.8269,18422.2489,-1228.3741
+2,citra_02,Salt & Pepper,Sedang,Minimum,5x5,1386.8269,9465.2304,-582.5099
+2,citra_02,Salt & Pepper,Sedang,Wiener,5x5,1386.8269,627.1094,54.7810
+2,citra_02,Salt & Pepper,Tinggi,Median,3x3,2747.8518,239.5800,91.2812
+2,citra_02,Salt & Pepper,Tinggi,Maksimum,3x3,2747.8518,14244.2330,-418.3770
+2,citra_02,Salt & Pepper,Tinggi,Minimum,3x3,2747.8518,7361.9427,-167.9163
+2,citra_02,Salt & Pepper,Tinggi,Wiener,3x3,2747.8518,1190.1601,56.6876
+2,citra_02,Salt & Pepper,Tinggi,Median,5x5,2747.8518,525.2099,80.8865
+2,citra_02,Salt & Pepper,Tinggi,Maksimum,5x5,2747.8518,25260.9312,-819.2974
+2,citra_02,Salt & Pepper,Tinggi,Minimum,5x5,2747.8518,12543.2796,-356.4758
+2,citra_02,Salt & Pepper,Tinggi,Wiener,5x5,2747.8518,897.9632,67.3213
+2,citra_02,Poisson,Rendah,Median,3x3,122.2551,196.3987,-60.6466
+2,citra_02,Poisson,Rendah,Maksimum,3x3,122.2551,2329.4864,-1805.4308
+2,citra_02,Poisson,Rendah,Minimum,3x3,122.2551,1922.9418,-1472.8929
+2,citra_02,Poisson,Rendah,Wiener,3x3,122.2551,131.7006,-7.7261
+2,citra_02,Poisson,Rendah,Median,5x5,122.2551,495.2917,-305.1297
+2,citra_02,Poisson,Rendah,Maksimum,5x5,122.2551,5137.0729,-4101.9292
+2,citra_02,Poisson,Rendah,Minimum,5x5,122.2551,3566.3341,-2817.1250
+2,citra_02,Poisson,Rendah,Wiener,5x5,122.2551,237.5980,-94.3461
+2,citra_02,Poisson,Sedang,Median,3x3,450.7409,289.5561,35.7600
+2,citra_02,Poisson,Sedang,Maksimum,3x3,450.7409,3225.6641,-615.6360
+2,citra_02,Poisson,Sedang,Minimum,3x3,450.7409,2665.6665,-491.3966
+2,citra_02,Poisson,Sedang,Wiener,3x3,450.7409,219.2685,51.3538
+2,citra_02,Poisson,Sedang,Median,5x5,450.7409,545.1831,-20.9527
+2,citra_02,Poisson,Sedang,Maksimum,5x5,450.7409,6851.9329,-1420.1488
+2,citra_02,Poisson,Sedang,Minimum,5x5,450.7409,4680.7062,-938.4471
+2,citra_02,Poisson,Sedang,Wiener,5x5,450.7409,312.5075,30.6681
+2,citra_02,Poisson,Tinggi,Median,3x3,1303.7110,542.1158,58.4175
+2,citra_02,Poisson,Tinggi,Maksimum,3x3,1303.7110,5033.8957,-286.1205
+2,citra_02,Poisson,Tinggi,Minimum,3x3,1303.7110,4680.8360,-259.0394
+2,citra_02,Poisson,Tinggi,Wiener,3x3,1303.7110,461.0024,64.6392
+2,citra_02,Poisson,Tinggi,Median,5x5,1303.7110,710.7857,45.4798
+2,citra_02,Poisson,Tinggi,Maksimum,5x5,1303.7110,9920.2684,-660.9254
+2,citra_02,Poisson,Tinggi,Minimum,5x5,1303.7110,7354.9531,-464.1552
+2,citra_02,Poisson,Tinggi,Wiener,5x5,1303.7110,488.9246,62.4975
+2,citra_02,Speckle,Rendah,Median,3x3,147.4306,201.9808,-37.0006
+2,citra_02,Speckle,Rendah,Maksimum,3x3,147.4306,2407.6123,-1533.0476
+2,citra_02,Speckle,Rendah,Minimum,3x3,147.4306,1963.1266,-1231.5595
+2,citra_02,Speckle,Rendah,Wiener,3x3,147.4306,139.5768,5.3271
+2,citra_02,Speckle,Rendah,Median,5x5,147.4306,499.6839,-238.9281
+2,citra_02,Speckle,Rendah,Maksimum,5x5,147.4306,5322.0903,-3509.8946
+2,citra_02,Speckle,Rendah,Minimum,5x5,147.4306,3569.2558,-2320.9730
+2,citra_02,Speckle,Rendah,Wiener,5x5,147.4306,245.2013,-66.3164
+2,citra_02,Speckle,Sedang,Median,3x3,621.0904,342.5824,44.8418
+2,citra_02,Speckle,Sedang,Maksimum,3x3,621.0904,3403.3870,-447.9697
+2,citra_02,Speckle,Sedang,Minimum,3x3,621.0904,3224.7668,-419.2106
+2,citra_02,Speckle,Sedang,Wiener,3x3,621.0904,301.2490,51.4968
+2,citra_02,Speckle,Sedang,Median,5x5,621.0904,583.1375,6.1107
+2,citra_02,Speckle,Sedang,Maksimum,5x5,621.0904,7251.1581,-1067.4884
+2,citra_02,Speckle,Sedang,Minimum,5x5,621.0904,5369.7874,-764.5743
+2,citra_02,Speckle,Sedang,Wiener,5x5,621.0904,366.6747,40.9627
+2,citra_02,Speckle,Tinggi,Median,3x3,1597.9337,603.2396,62.2488
+2,citra_02,Speckle,Tinggi,Maksimum,3x3,1597.9337,4655.3903,-191.3381
+2,citra_02,Speckle,Tinggi,Minimum,3x3,1597.9337,6439.2358,-302.9727
+2,citra_02,Speckle,Tinggi,Wiener,3x3,1597.9337,704.1710,55.9324
+2,citra_02,Speckle,Tinggi,Median,5x5,1597.9337,764.8882,52.1327
+2,citra_02,Speckle,Tinggi,Maksimum,5x5,1597.9337,9437.5850,-490.6118
+2,citra_02,Speckle,Tinggi,Minimum,5x5,1597.9337,9865.8869,-517.4153
+2,citra_02,Speckle,Tinggi,Wiener,5x5,1597.9337,681.5615,57.3473
+3,citra_03,Gaussian,Rendah,Median,3x3,98.8884,719.6452,-627.7348
+3,citra_03,Gaussian,Rendah,Maksimum,3x3,98.8884,5272.6125,-5231.8820
+3,citra_03,Gaussian,Rendah,Minimum,3x3,98.8884,3676.5699,-3617.8983
+3,citra_03,Gaussian,Rendah,Wiener,3x3,98.8884,526.1968,-432.1118
+3,citra_03,Gaussian,Rendah,Median,5x5,98.8884,1487.8746,-1404.5998
+3,citra_03,Gaussian,Rendah,Maksimum,5x5,98.8884,9908.1890,-9919.5672
+3,citra_03,Gaussian,Rendah,Minimum,5x5,98.8884,5864.8762,-5830.8034
+3,citra_03,Gaussian,Rendah,Wiener,5x5,98.8884,1062.2372,-974.1779
+3,citra_03,Gaussian,Sedang,Median,3x3,584.6236,854.6023,-46.1799
+3,citra_03,Gaussian,Sedang,Maksimum,3x3,584.6236,6416.3356,-997.5156
+3,citra_03,Gaussian,Sedang,Minimum,3x3,584.6236,4898.4671,-737.8839
+3,citra_03,Gaussian,Sedang,Wiener,3x3,584.6236,624.4406,-6.8107
+3,citra_03,Gaussian,Sedang,Median,5x5,584.6236,1515.1961,-159.1746
+3,citra_03,Gaussian,Sedang,Maksimum,5x5,584.6236,11895.7568,-1934.7718
+3,citra_03,Gaussian,Sedang,Minimum,5x5,584.6236,7818.9671,-1237.4360
+3,citra_03,Gaussian,Sedang,Wiener,5x5,584.6236,1130.3670,-93.3495
+3,citra_03,Gaussian,Tinggi,Median,3x3,1718.7646,1127.4744,34.4020
+3,citra_03,Gaussian,Tinggi,Maksimum,3x3,1718.7646,9116.2708,-430.3967
+3,citra_03,Gaussian,Tinggi,Minimum,3x3,1718.7646,6941.6019,-303.8716
+3,citra_03,Gaussian,Tinggi,Wiener,3x3,1718.7646,858.3716,50.0588
+3,citra_03,Gaussian,Tinggi,Median,5x5,1718.7646,1605.4163,6.5948
+3,citra_03,Gaussian,Tinggi,Maksimum,5x5,1718.7646,15869.8838,-823.3308
+3,citra_03,Gaussian,Tinggi,Minimum,5x5,1718.7646,10032.1220,-483.6821
+3,citra_03,Gaussian,Tinggi,Wiener,5x5,1718.7646,1270.8347,26.0612
+3,citra_03,Salt & Pepper,Rendah,Median,3x3,411.1231,705.5099,-71.6055
+3,citra_03,Salt & Pepper,Rendah,Maksimum,3x3,411.1231,6818.0192,-1558.3888
+3,citra_03,Salt & Pepper,Rendah,Minimum,3x3,411.1231,4404.0078,-971.2139
+3,citra_03,Salt & Pepper,Rendah,Wiener,3x3,411.1231,736.1851,-79.0668
+3,citra_03,Salt & Pepper,Rendah,Median,5x5,411.1231,1490.3969,-262.5184
+3,citra_03,Salt & Pepper,Rendah,Maksimum,5x5,411.1231,13106.2404,-3087.9115
+3,citra_03,Salt & Pepper,Rendah,Minimum,5x5,411.1231,7459.5362,-1714.4289
+3,citra_03,Salt & Pepper,Rendah,Wiener,5x5,411.1231,1161.7416,-182.5776
+3,citra_03,Salt & Pepper,Sedang,Median,3x3,1246.9967,750.1333,39.8448
+3,citra_03,Salt & Pepper,Sedang,Maksimum,3x3,1246.9967,9985.9145,-700.7972
+3,citra_03,Salt & Pepper,Sedang,Minimum,3x3,1246.9967,6184.1292,-395.9219
+3,citra_03,Salt & Pepper,Sedang,Wiener,3x3,1246.9967,1034.5507,17.0366
+3,citra_03,Salt & Pepper,Sedang,Median,5x5,1246.9967,1506.4313,-20.8048
+3,citra_03,Salt & Pepper,Sedang,Maksimum,5x5,1246.9967,18174.8076,-1357.4864
+3,citra_03,Salt & Pepper,Sedang,Minimum,5x5,1246.9967,10460.6456,-738.8672
+3,citra_03,Salt & Pepper,Sedang,Wiener,5x5,1246.9967,1329.5398,-6.6193
+3,citra_03,Salt & Pepper,Tinggi,Median,3x3,2466.0943,827.4706,66.4461
+3,citra_03,Salt & Pepper,Tinggi,Maksimum,3x3,2466.0943,13795.4848,-459.4062
+3,citra_03,Salt & Pepper,Tinggi,Minimum,3x3,2466.0943,8382.5161,-239.9106
+3,citra_03,Salt & Pepper,Tinggi,Wiener,3x3,2466.0943,1334.8965,45.8700
+3,citra_03,Salt & Pepper,Tinggi,Median,5x5,2466.0943,1531.9914,37.8778
+3,citra_03,Salt & Pepper,Tinggi,Maksimum,5x5,2466.0943,22373.9835,-807.2639
+3,citra_03,Salt & Pepper,Tinggi,Minimum,5x5,2466.0943,13096.2249,-431.0513
+3,citra_03,Salt & Pepper,Tinggi,Wiener,5x5,2466.0943,1524.1673,38.1951
+3,citra_03,Poisson,Rendah,Median,3x3,131.7414,729.5416,-453.7681
+3,citra_03,Poisson,Rendah,Maksimum,3x3,131.7414,5482.4995,-4061.5630
+3,citra_03,Poisson,Rendah,Minimum,3x3,131.7414,3634.7696,-2659.0194
+3,citra_03,Poisson,Rendah,Wiener,3x3,131.7414,531.1583,-303.1826
+3,citra_03,Poisson,Rendah,Median,5x5,131.7414,1495.7930,-1035.4012
+3,citra_03,Poisson,Rendah,Maksimum,5x5,131.7414,10419.1548,-7808.7958
+3,citra_03,Poisson,Rendah,Minimum,5x5,131.7414,5628.2342,-4172.1849
+3,citra_03,Poisson,Rendah,Wiener,5x5,131.7414,1069.7044,-711.9731
+3,citra_03,Poisson,Sedang,Median,3x3,501.0697,838.8227,-67.4064
+3,citra_03,Poisson,Sedang,Maksimum,3x3,501.0697,6578.7247,-1212.9361
+3,citra_03,Poisson,Sedang,Minimum,3x3,501.0697,4378.3527,-773.8012
+3,citra_03,Poisson,Sedang,Wiener,3x3,501.0697,604.7784,-20.6975
+3,citra_03,Poisson,Sedang,Median,5x5,501.0697,1534.1164,-206.1683
+3,citra_03,Poisson,Sedang,Maksimum,5x5,501.0697,12567.4760,-2408.1295
+3,citra_03,Poisson,Sedang,Minimum,5x5,501.0697,6750.6144,-1247.2407
+3,citra_03,Poisson,Sedang,Wiener,5x5,501.0697,1122.0799,-123.9369
+3,citra_03,Poisson,Tinggi,Median,3x3,1544.1481,1122.6392,27.2972
+3,citra_03,Poisson,Tinggi,Maksimum,3x3,1544.1481,9134.2824,-491.5419
+3,citra_03,Poisson,Tinggi,Minimum,3x3,1544.1481,6443.5188,-317.2863
+3,citra_03,Poisson,Tinggi,Wiener,3x3,1544.1481,825.1904,46.5602
+3,citra_03,Poisson,Tinggi,Median,5x5,1544.1481,1671.6416,-8.2566
+3,citra_03,Poisson,Tinggi,Maksimum,5x5,1544.1481,16715.6401,-982.5153
+3,citra_03,Poisson,Tinggi,Minimum,5x5,1544.1481,9438.9543,-511.2726
+3,citra_03,Poisson,Tinggi,Wiener,5x5,1544.1481,1256.5771,18.6233
+3,citra_03,Speckle,Rendah,Median,3x3,141.6068,731.2725,-416.4104
+3,citra_03,Speckle,Rendah,Maksimum,3x3,141.6068,5584.7266,-3843.8253
+3,citra_03,Speckle,Rendah,Minimum,3x3,141.6068,3597.3733,-2440.3951
+3,citra_03,Speckle,Rendah,Wiener,3x3,141.6068,535.2078,-277.9534
+3,citra_03,Speckle,Rendah,Median,5x5,141.6068,1498.5102,-958.2188
+3,citra_03,Speckle,Rendah,Maksimum,5x5,141.6068,10736.4117,-7481.8452
+3,citra_03,Speckle,Rendah,Minimum,5x5,141.6068,5504.9894,-3787.5165
+3,citra_03,Speckle,Rendah,Wiener,5x5,141.6068,1075.6534,-659.6055
+3,citra_03,Speckle,Sedang,Median,3x3,645.0357,882.6618,-36.8392
+3,citra_03,Speckle,Sedang,Maksimum,3x3,645.0357,7041.9280,-991.7113
+3,citra_03,Speckle,Sedang,Minimum,3x3,645.0357,4588.7948,-611.4016
+3,citra_03,Speckle,Sedang,Wiener,3x3,645.0357,647.2595,-0.3447
+3,citra_03,Speckle,Sedang,Median,5x5,645.0357,1566.3311,-142.8286
+3,citra_03,Speckle,Sedang,Maksimum,5x5,645.0357,13656.3376,-2017.1443
+3,citra_03,Speckle,Sedang,Minimum,5x5,645.0357,6864.5948,-964.2193
+3,citra_03,Speckle,Sedang,Wiener,5x5,645.0357,1161.9327,-80.1346
+3,citra_03,Speckle,Tinggi,Median,3x3,1754.8039,1161.9339,33.7855
+3,citra_03,Speckle,Tinggi,Maksimum,3x3,1754.8039,9271.4475,-428.3467
+3,citra_03,Speckle,Tinggi,Minimum,3x3,1754.8039,7314.6887,-316.8380
+3,citra_03,Speckle,Tinggi,Wiener,3x3,1754.8039,948.0801,45.9723
+3,citra_03,Speckle,Tinggi,Median,5x5,1754.8039,1721.8132,1.8800
+3,citra_03,Speckle,Tinggi,Maksimum,5x5,1754.8039,17261.7827,-883.6873
+3,citra_03,Speckle,Tinggi,Minimum,5x5,1754.8039,10557.9362,-501.6590
+3,citra_03,Speckle,Tinggi,Wiener,5x5,1754.8039,1358.5663,22.5802
+4,citra_04,Gaussian,Rendah,Median,3x3,99.4637,180.5154,-81.4888
+4,citra_04,Gaussian,Rendah,Maksimum,3x3,99.4637,1635.7791,-1544.5999
+4,citra_04,Gaussian,Rendah,Minimum,3x3,99.4637,1642.4651,-1551.3219
+4,citra_04,Gaussian,Rendah,Wiener,3x3,99.4637,114.6339,-15.2520
+4,citra_04,Gaussian,Rendah,Median,5x5,99.4637,376.5881,-278.6189
+4,citra_04,Gaussian,Rendah,Maksimum,5x5,99.4637,3215.8206,-3133.1617
+4,citra_04,Gaussian,Rendah,Minimum,5x5,99.4637,3445.3334,-3363.9121
+4,citra_04,Gaussian,Rendah,Wiener,5x5,99.4637,224.9148,-126.1276
+4,citra_04,Gaussian,Sedang,Median,3x3,599.3078,293.3825,51.0464
+4,citra_04,Gaussian,Sedang,Maksimum,3x3,599.3078,2963.8724,-394.5493
+4,citra_04,Gaussian,Sedang,Minimum,3x3,599.3078,2847.9578,-375.2078
+4,citra_04,Gaussian,Sedang,Wiener,3x3,599.3078,220.9112,63.1389
+4,citra_04,Gaussian,Sedang,Median,5x5,599.3078,429.2946,28.3683
+4,citra_04,Gaussian,Sedang,Maksimum,5x5,599.3078,5515.9806,-820.3919
+4,citra_04,Gaussian,Sedang,Minimum,5x5,599.3078,5380.2785,-797.7488
+4,citra_04,Gaussian,Sedang,Wiener,5x5,599.3078,307.0433,48.7670
+4,citra_04,Gaussian,Tinggi,Median,3x3,1784.1769,543.2205,69.5534
+4,citra_04,Gaussian,Tinggi,Maksimum,3x3,1784.1769,5928.2690,-232.2691
+4,citra_04,Gaussian,Tinggi,Minimum,3x3,1784.1769,5379.3427,-201.5028
+4,citra_04,Gaussian,Tinggi,Wiener,3x3,1784.1769,463.8070,74.0044
+4,citra_04,Gaussian,Tinggi,Median,5x5,1784.1769,544.7499,69.4677
+4,citra_04,Gaussian,Tinggi,Maksimum,5x5,1784.1769,10004.5173,-460.7357
+4,citra_04,Gaussian,Tinggi,Minimum,5x5,1784.1769,8836.6844,-395.2807
+4,citra_04,Gaussian,Tinggi,Wiener,5x5,1784.1769,455.2560,74.4837
+4,citra_04,Salt & Pepper,Rendah,Median,3x3,396.3716,158.6518,59.9740
+4,citra_04,Salt & Pepper,Rendah,Maksimum,3x3,396.3716,3125.1306,-688.4345
+4,citra_04,Salt & Pepper,Rendah,Minimum,3x3,396.3716,2769.7281,-598.7706
+4,citra_04,Salt & Pepper,Rendah,Wiener,3x3,396.3716,361.2810,8.8530
+4,citra_04,Salt & Pepper,Rendah,Median,5x5,396.3716,370.5670,6.5102
+4,citra_04,Salt & Pepper,Rendah,Maksimum,5x5,396.3716,6913.3002,-1644.1462
+4,citra_04,Salt & Pepper,Rendah,Minimum,5x5,396.3716,6121.7598,-1444.4496
+4,citra_04,Salt & Pepper,Rendah,Wiener,5x5,396.3716,345.0326,12.9522
+4,citra_04,Salt & Pepper,Sedang,Median,3x3,1173.4450,175.4175,85.0511
+4,citra_04,Salt & Pepper,Sedang,Maksimum,3x3,1173.4450,6265.6710,-433.9552
+4,citra_04,Salt & Pepper,Sedang,Minimum,3x3,1173.4450,5140.7105,-338.0870
+4,citra_04,Salt & Pepper,Sedang,Wiener,3x3,1173.4450,672.2482,42.7116
+4,citra_04,Salt & Pepper,Sedang,Median,5x5,1173.4450,378.2548,67.7654
+4,citra_04,Salt & Pepper,Sedang,Maksimum,5x5,1173.4450,12830.6634,-993.4184
+4,citra_04,Salt & Pepper,Sedang,Minimum,5x5,1173.4450,10516.1433,-796.1769
+4,citra_04,Salt & Pepper,Sedang,Wiener,5x5,1173.4450,509.7425,56.5602
+4,citra_04,Salt & Pepper,Tinggi,Median,3x3,2347.0900,207.5338,91.1578
+4,citra_04,Salt & Pepper,Tinggi,Maksimum,3x3,2347.0900,10012.7406,-326.6023
+4,citra_04,Salt & Pepper,Tinggi,Minimum,3x3,2347.0900,8212.3998,-249.8971
+4,citra_04,Salt & Pepper,Tinggi,Wiener,3x3,2347.0900,950.0397,59.5227
+4,citra_04,Salt & Pepper,Tinggi,Median,5x5,2347.0900,394.2487,83.2027
+4,citra_04,Salt & Pepper,Tinggi,Maksimum,5x5,2347.0900,17678.2302,-653.1978
+4,citra_04,Salt & Pepper,Tinggi,Minimum,5x5,2347.0900,14348.2916,-511.3226
+4,citra_04,Salt & Pepper,Tinggi,Wiener,5x5,2347.0900,685.1910,70.8068
+4,citra_04,Poisson,Rendah,Median,3x3,150.6803,191.2262,-26.9085
+4,citra_04,Poisson,Rendah,Maksimum,3x3,150.6803,1847.5304,-1126.1259
+4,citra_04,Poisson,Rendah,Minimum,3x3,150.6803,1697.0680,-1026.2706
+4,citra_04,Poisson,Rendah,Wiener,3x3,150.6803,126.9704,15.7353
+4,citra_04,Poisson,Rendah,Median,5x5,150.6803,382.1207,-153.5970
+4,citra_04,Poisson,Rendah,Maksimum,5x5,150.6803,3682.0639,-2343.6263
+4,citra_04,Poisson,Rendah,Minimum,5x5,150.6803,3417.3350,-2167.9372
+4,citra_04,Poisson,Rendah,Wiener,5x5,150.6803,236.6135,-57.0302
+4,citra_04,Poisson,Sedang,Median,3x3,580.5621,290.3761,49.9836
+4,citra_04,Poisson,Sedang,Maksimum,3x3,580.5621,3074.4146,-429.5583
+4,citra_04,Poisson,Sedang,Minimum,3x3,580.5621,2633.8591,-353.6740
+4,citra_04,Poisson,Sedang,Wiener,3x3,580.5621,224.1192,61.3962
+4,citra_04,Poisson,Sedang,Median,5x5,580.5621,431.1629,25.7335
+4,citra_04,Poisson,Sedang,Maksimum,5x5,580.5621,5906.6368,-917.3997
+4,citra_04,Poisson,Sedang,Minimum,5x5,580.5621,4793.3603,-725.6413
+4,citra_04,Poisson,Sedang,Wiener,5x5,580.5621,310.7267,46.4783
+4,citra_04,Poisson,Tinggi,Median,3x3,1763.2922,568.4560,67.7617
+4,citra_04,Poisson,Tinggi,Maksimum,3x3,1763.2922,5907.7689,-235.0420
+4,citra_04,Poisson,Tinggi,Minimum,3x3,1763.2922,5264.3575,-198.5528
+4,citra_04,Poisson,Tinggi,Wiener,3x3,1763.2922,482.8906,72.6143
+4,citra_04,Poisson,Tinggi,Median,5x5,1763.2922,580.5111,67.0780
+4,citra_04,Poisson,Tinggi,Maksimum,5x5,1763.2922,10332.2564,-485.9639
+4,citra_04,Poisson,Tinggi,Minimum,5x5,1763.2922,8367.2545,-374.5246
+4,citra_04,Poisson,Tinggi,Wiener,5x5,1763.2922,464.8203,73.6391
+4,citra_04,Speckle,Rendah,Median,3x3,170.6086,194.2635,-13.8650
+4,citra_04,Speckle,Rendah,Maksimum,3x3,170.6086,1916.5197,-1023.3427
+4,citra_04,Speckle,Rendah,Minimum,3x3,170.6086,1716.4886,-906.0971
+4,citra_04,Speckle,Rendah,Wiener,3x3,170.6086,133.4171,21.7993
+4,citra_04,Speckle,Rendah,Median,5x5,170.6086,384.6916,-125.4819
+4,citra_04,Speckle,Rendah,Maksimum,5x5,170.6086,3837.4243,-2149.2555
+4,citra_04,Speckle,Rendah,Minimum,5x5,170.6086,3370.2110,-1875.4047
+4,citra_04,Speckle,Rendah,Wiener,5x5,170.6086,243.0914,-42.4848
+4,citra_04,Speckle,Sedang,Median,3x3,791.7786,334.9208,57.7002
+4,citra_04,Speckle,Sedang,Maksimum,3x3,791.7786,3441.4306,-334.6456
+4,citra_04,Speckle,Sedang,Minimum,3x3,791.7786,3227.4996,-307.6265
+4,citra_04,Speckle,Sedang,Wiener,3x3,791.7786,301.3939,61.9346
+4,citra_04,Speckle,Sedang,Median,5x5,791.7786,454.9568,42.5399
+4,citra_04,Speckle,Sedang,Maksimum,5x5,791.7786,6522.8199,-723.8187
+4,citra_04,Speckle,Sedang,Minimum,5x5,791.7786,5466.3296,-590.3861
+4,citra_04,Speckle,Sedang,Wiener,5x5,791.7786,362.9727,54.1573
+4,citra_04,Speckle,Tinggi,Median,3x3,2119.9366,629.9089,70.2864
+4,citra_04,Speckle,Tinggi,Maksimum,3x3,2119.9366,5761.7129,-171.7870
+4,citra_04,Speckle,Tinggi,Minimum,3x3,2119.9366,7081.8043,-234.0574
+4,citra_04,Speckle,Tinggi,Wiener,3x3,2119.9366,663.7051,68.6922
+4,citra_04,Speckle,Tinggi,Median,5x5,2119.9366,600.7497,71.6619
+4,citra_04,Speckle,Tinggi,Maksimum,5x5,2119.9366,10027.1358,-372.9922
+4,citra_04,Speckle,Tinggi,Minimum,5x5,2119.9366,10940.1879,-416.0620
+4,citra_04,Speckle,Tinggi,Wiener,5x5,2119.9366,599.1524,71.7373
+5,citra_05,Gaussian,Rendah,Median,3x3,98.8874,405.9264,-310.4938
+5,citra_05,Gaussian,Rendah,Maksimum,3x3,98.8874,2628.8540,-2558.4330
+5,citra_05,Gaussian,Rendah,Minimum,3x3,98.8874,2668.6246,-2598.6511
+5,citra_05,Gaussian,Rendah,Wiener,3x3,98.8874,240.6563,-143.3641
+5,citra_05,Gaussian,Rendah,Median,5x5,98.8874,606.8607,-513.6889
+5,citra_05,Gaussian,Rendah,Maksimum,5x5,98.8874,4504.1391,-4454.8182
+5,citra_05,Gaussian,Rendah,Minimum,5x5,98.8874,5317.5662,-5277.3977
+5,citra_05,Gaussian,Rendah,Wiener,5x5,98.8874,407.6685,-312.2555
+5,citra_05,Gaussian,Sedang,Median,3x3,583.7029,520.6188,10.8076
+5,citra_05,Gaussian,Sedang,Maksimum,3x3,583.7029,4038.1684,-591.8192
+5,citra_05,Gaussian,Sedang,Minimum,3x3,583.7029,3786.3142,-548.6715
+5,citra_05,Gaussian,Sedang,Wiener,3x3,583.7029,358.3853,38.6014
+5,citra_05,Gaussian,Sedang,Median,5x5,583.7029,670.1250,-14.8058
+5,citra_05,Gaussian,Sedang,Maksimum,5x5,583.7029,7084.4804,-1113.7135
+5,citra_05,Gaussian,Sedang,Minimum,5x5,583.7029,7107.2173,-1117.6088
+5,citra_05,Gaussian,Sedang,Wiener,5x5,583.7029,492.1123,15.6913
+5,citra_05,Gaussian,Tinggi,Median,3x3,1717.7662,772.7277,55.0156
+5,citra_05,Gaussian,Tinggi,Maksimum,3x3,1717.7662,7224.8904,-320.5980
+5,citra_05,Gaussian,Tinggi,Minimum,3x3,1717.7662,5751.2661,-234.8108
+5,citra_05,Gaussian,Tinggi,Wiener,3x3,1717.7662,605.4641,64.7528
+5,citra_05,Gaussian,Tinggi,Median,5x5,1717.7662,807.2577,53.0054
+5,citra_05,Gaussian,Tinggi,Maksimum,5x5,1717.7662,12086.9906,-603.6458
+5,citra_05,Gaussian,Tinggi,Minimum,5x5,1717.7662,9375.8012,-445.8136
+5,citra_05,Gaussian,Tinggi,Wiener,5x5,1717.7662,653.9490,61.9303
+5,citra_05,Salt & Pepper,Rendah,Median,3x3,415.0381,391.6343,5.6390
+5,citra_05,Salt & Pepper,Rendah,Maksimum,3x3,415.0381,4577.1762,-1002.8328
+5,citra_05,Salt & Pepper,Rendah,Minimum,3x3,415.0381,3269.2358,-687.6953
+5,citra_05,Salt & Pepper,Rendah,Wiener,3x3,415.0381,489.6840,-17.9853
+5,citra_05,Salt & Pepper,Rendah,Median,5x5,415.0381,602.3271,-45.1257
+5,citra_05,Salt & Pepper,Rendah,Maksimum,5x5,415.0381,9274.3370,-2134.5748
+5,citra_05,Salt & Pepper,Rendah,Minimum,5x5,415.0381,6498.5736,-1465.7776
+5,citra_05,Salt & Pepper,Rendah,Wiener,5x5,415.0381,514.4760,-23.9587
+5,citra_05,Salt & Pepper,Sedang,Median,3x3,1227.9162,423.0569,65.5468
+5,citra_05,Salt & Pepper,Sedang,Maksimum,3x3,1227.9162,8510.3160,-593.0698
+5,citra_05,Salt & Pepper,Sedang,Minimum,3x3,1227.9162,4782.0767,-289.4465
+5,citra_05,Salt & Pepper,Sedang,Wiener,3x3,1227.9162,830.9088,32.3318
+5,citra_05,Salt & Pepper,Sedang,Median,5x5,1227.9162,620.6567,49.4545
+5,citra_05,Salt & Pepper,Sedang,Maksimum,5x5,1227.9162,16827.9222,-1270.4455
+5,citra_05,Salt & Pepper,Sedang,Minimum,5x5,1227.9162,8900.1440,-624.8169
+5,citra_05,Salt & Pepper,Sedang,Wiener,5x5,1227.9162,702.6116,42.7802
+5,citra_05,Salt & Pepper,Tinggi,Median,3x3,2460.6079,480.8967,80.4562
+5,citra_05,Salt & Pepper,Tinggi,Maksimum,3x3,2460.6079,13366.0584,-443.2015
+5,citra_05,Salt & Pepper,Tinggi,Minimum,3x3,2460.6079,6759.9947,-174.7286
+5,citra_05,Salt & Pepper,Tinggi,Wiener,3x3,2460.6079,1137.0356,53.7905
+5,citra_05,Salt & Pepper,Tinggi,Median,5x5,2460.6079,651.7298,73.5135
+5,citra_05,Salt & Pepper,Tinggi,Maksimum,5x5,2460.6079,23057.8963,-837.0813
+5,citra_05,Salt & Pepper,Tinggi,Minimum,5x5,2460.6079,11021.2254,-347.9066
+5,citra_05,Salt & Pepper,Tinggi,Wiener,5x5,2460.6079,917.7047,62.7041
+5,citra_05,Poisson,Rendah,Median,3x3,123.1548,412.6267,-235.0472
+5,citra_05,Poisson,Rendah,Maksimum,3x3,123.1548,2816.0732,-2186.6126
+5,citra_05,Poisson,Rendah,Minimum,3x3,123.1548,2622.5827,-2029.5010
+5,citra_05,Poisson,Rendah,Wiener,3x3,123.1548,248.0067,-101.3780
+5,citra_05,Poisson,Rendah,Median,5x5,123.1548,610.4967,-395.7149
+5,citra_05,Poisson,Rendah,Maksimum,5x5,123.1548,4983.9541,-3946.9020
+5,citra_05,Poisson,Rendah,Minimum,5x5,123.1548,5089.9198,-4032.9446
+5,citra_05,Poisson,Rendah,Wiener,5x5,123.1548,410.5185,-233.3353
+5,citra_05,Poisson,Sedang,Median,3x3,482.0563,499.7929,-3.6794
+5,citra_05,Poisson,Sedang,Maksimum,3x3,482.0563,4028.6104,-735.7136
+5,citra_05,Poisson,Sedang,Minimum,3x3,482.0563,3313.9539,-587.4620
+5,citra_05,Poisson,Sedang,Wiener,3x3,482.0563,340.0917,29.4498
+5,citra_05,Poisson,Sedang,Median,5x5,482.0563,659.0697,-36.7205
+5,citra_05,Poisson,Sedang,Maksimum,5x5,482.0563,7342.2296,-1423.1061
+5,citra_05,Poisson,Sedang,Minimum,5x5,482.0563,6052.6508,-1155.5900
+5,citra_05,Poisson,Sedang,Wiener,5x5,482.0563,470.9842,2.2968
+5,citra_05,Poisson,Tinggi,Median,3x3,1486.6775,749.4121,49.5915
+5,citra_05,Poisson,Tinggi,Maksimum,3x3,1486.6775,6811.2259,-358.1509
+5,citra_05,Poisson,Tinggi,Minimum,3x3,1486.6775,5213.0309,-250.6497
+5,citra_05,Poisson,Tinggi,Wiener,3x3,1486.6775,574.5044,61.3565
+5,citra_05,Poisson,Tinggi,Median,5x5,1486.6775,813.7510,45.2638
+5,citra_05,Poisson,Tinggi,Maksimum,5x5,1486.6775,11884.4108,-699.3940
+5,citra_05,Poisson,Tinggi,Minimum,5x5,1486.6775,8380.6285,-463.7153
+5,citra_05,Poisson,Tinggi,Wiener,5x5,1486.6775,617.1898,58.4853
+5,citra_05,Speckle,Rendah,Median,3x3,125.6620,413.0374,-228.6891
+5,citra_05,Speckle,Rendah,Maksimum,3x3,125.6620,2880.1672,-2191.9948
+5,citra_05,Speckle,Rendah,Minimum,3x3,125.6620,2568.8152,-1944.2254
+5,citra_05,Speckle,Rendah,Wiener,3x3,125.6620,251.3386,-100.0116
+5,citra_05,Speckle,Rendah,Median,5x5,125.6620,611.0823,-386.2903
+5,citra_05,Speckle,Rendah,Maksimum,5x5,125.6620,5167.7376,-4012.4097
+5,citra_05,Speckle,Rendah,Minimum,5x5,125.6620,4913.5362,-3810.1199
+5,citra_05,Speckle,Rendah,Wiener,5x5,125.6620,413.1993,-228.8179
+5,citra_05,Speckle,Sedang,Median,3x3,590.6634,530.1997,10.2366
+5,citra_05,Speckle,Sedang,Maksimum,3x3,590.6634,4371.7069,-640.1351
+5,citra_05,Speckle,Sedang,Minimum,3x3,590.6634,3426.3656,-480.0877
+5,citra_05,Speckle,Sedang,Wiener,3x3,590.6634,386.0584,34.6399
+5,citra_05,Speckle,Sedang,Median,5x5,590.6634,680.5826,-15.2234
+5,citra_05,Speckle,Sedang,Maksimum,5x5,590.6634,7985.2039,-1251.9043
+5,citra_05,Speckle,Sedang,Minimum,5x5,590.6634,5855.4419,-891.3331
+5,citra_05,Speckle,Sedang,Wiener,5x5,590.6634,501.5998,15.0786
+5,citra_05,Speckle,Tinggi,Median,3x3,1611.0662,770.6606,52.1646
+5,citra_05,Speckle,Tinggi,Maksimum,3x3,1611.0662,6627.3075,-311.3616
+5,citra_05,Speckle,Tinggi,Minimum,3x3,1611.0662,5833.3373,-262.0793
+5,citra_05,Speckle,Tinggi,Wiener,3x3,1611.0662,689.7006,57.1898
+5,citra_05,Speckle,Tinggi,Median,5x5,1611.0662,835.1273,48.1631
+5,citra_05,Speckle,Tinggi,Maksimum,5x5,1611.0662,11491.5674,-613.2896
+5,citra_05,Speckle,Tinggi,Minimum,5x5,1611.0662,8796.4778,-446.0035
+5,citra_05,Speckle,Tinggi,Wiener,5x5,1611.0662,699.7181,56.5680
+6,citra_06,Gaussian,Rendah,Median,3x3,99.4267,216.2170,-117.4637
+6,citra_06,Gaussian,Rendah,Maksimum,3x3,99.4267,2149.1506,-2061.5434
+6,citra_06,Gaussian,Rendah,Minimum,3x3,99.4267,2041.9840,-1953.7588
+6,citra_06,Gaussian,Rendah,Wiener,3x3,99.4267,156.7236,-57.6273
+6,citra_06,Gaussian,Rendah,Median,5x5,99.4267,548.2358,-451.3971
+6,citra_06,Gaussian,Rendah,Maksimum,5x5,99.4267,4313.7644,-4238.6391
+6,citra_06,Gaussian,Rendah,Minimum,5x5,99.4267,4210.1770,-4134.4543
+6,citra_06,Gaussian,Rendah,Wiener,5x5,99.4267,345.7437,-247.7374
+6,citra_06,Gaussian,Sedang,Median,3x3,594.9749,341.0591,42.6767
+6,citra_06,Gaussian,Sedang,Maksimum,3x3,594.9749,3489.1500,-486.4365
+6,citra_06,Gaussian,Sedang,Minimum,3x3,594.9749,3215.1297,-440.3807
+6,citra_06,Gaussian,Sedang,Wiener,3x3,594.9749,261.6141,56.0294
+6,citra_06,Gaussian,Sedang,Median,5x5,594.9749,609.8214,-2.4953
+6,citra_06,Gaussian,Sedang,Maksimum,5x5,594.9749,6698.3032,-1025.8127
+6,citra_06,Gaussian,Sedang,Minimum,5x5,594.9749,6078.3220,-921.6098
+6,citra_06,Gaussian,Sedang,Wiener,5x5,594.9749,434.3236,27.0014
+6,citra_06,Gaussian,Tinggi,Median,3x3,1782.8149,602.6408,66.1972
+6,citra_06,Gaussian,Tinggi,Maksimum,3x3,1782.8149,6620.0073,-271.3233
+6,citra_06,Gaussian,Tinggi,Minimum,3x3,1782.8149,5506.4022,-208.8600
+6,citra_06,Gaussian,Tinggi,Wiener,3x3,1782.8149,507.2345,71.5487
+6,citra_06,Gaussian,Tinggi,Median,5x5,1782.8149,735.2656,58.7582
+6,citra_06,Gaussian,Tinggi,Maksimum,5x5,1782.8149,11513.4802,-545.8035
+6,citra_06,Gaussian,Tinggi,Minimum,5x5,1782.8149,8984.7058,-403.9618
+6,citra_06,Gaussian,Tinggi,Wiener,5x5,1782.8149,596.2999,66.5529
+6,citra_06,Salt & Pepper,Rendah,Median,3x3,387.3239,193.1900,50.1219
+6,citra_06,Salt & Pepper,Rendah,Maksimum,3x3,387.3239,3830.4023,-888.9403
+6,citra_06,Salt & Pepper,Rendah,Minimum,3x3,387.3239,2824.2599,-629.1726
+6,citra_06,Salt & Pepper,Rendah,Wiener,3x3,387.3239,378.1160,2.3773
+6,citra_06,Salt & Pepper,Rendah,Median,5x5,387.3239,540.7084,-39.6011
+6,citra_06,Salt & Pepper,Rendah,Maksimum,5x5,387.3239,8348.2007,-2055.3539
+6,citra_06,Salt & Pepper,Rendah,Minimum,5x5,387.3239,5970.8943,-1441.5765
+6,citra_06,Salt & Pepper,Rendah,Wiener,5x5,387.3239,453.0593,-16.9717
+6,citra_06,Salt & Pepper,Sedang,Median,3x3,1187.4961,217.0185,81.7247
+6,citra_06,Salt & Pepper,Sedang,Maksimum,3x3,1187.4961,7418.8484,-524.7472
+6,citra_06,Salt & Pepper,Sedang,Minimum,3x3,1187.4961,4729.1014,-298.2414
+6,citra_06,Salt & Pepper,Sedang,Wiener,3x3,1187.4961,698.0653,41.2154
+6,citra_06,Salt & Pepper,Sedang,Median,5x5,1187.4961,551.7975,53.5327
+6,citra_06,Salt & Pepper,Sedang,Maksimum,5x5,1187.4961,15072.3225,-1169.2524
+6,citra_06,Salt & Pepper,Sedang,Minimum,5x5,1187.4961,9299.3079,-683.1022
+6,citra_06,Salt & Pepper,Sedang,Wiener,5x5,1187.4961,630.9688,46.8656
+6,citra_06,Salt & Pepper,Tinggi,Median,3x3,2379.0617,261.5849,89.0047
+6,citra_06,Salt & Pepper,Tinggi,Maksimum,3x3,2379.0617,11784.9070,-395.3595
+6,citra_06,Salt & Pepper,Tinggi,Minimum,3x3,2379.0617,7092.5445,-198.1236
+6,citra_06,Salt & Pepper,Tinggi,Wiener,3x3,2379.0617,980.0857,58.8037
+6,citra_06,Salt & Pepper,Tinggi,Median,5x5,2379.0617,576.1085,75.7842
+6,citra_06,Salt & Pepper,Tinggi,Maksimum,5x5,2379.0617,20557.2703,-764.0915
+6,citra_06,Salt & Pepper,Tinggi,Minimum,5x5,2379.0617,12054.0407,-406.6721
+6,citra_06,Salt & Pepper,Tinggi,Wiener,5x5,2379.0617,820.9647,65.4921
+6,citra_06,Poisson,Rendah,Median,3x3,134.9195,225.7660,-67.3339
+6,citra_06,Poisson,Rendah,Maksimum,3x3,134.9195,2338.5337,-1633.2809
+6,citra_06,Poisson,Rendah,Minimum,3x3,134.9195,2041.9689,-1413.4722
+6,citra_06,Poisson,Rendah,Wiener,3x3,134.9195,165.6717,-22.7930
+6,citra_06,Poisson,Rendah,Median,5x5,134.9195,553.1192,-309.9624
+6,citra_06,Poisson,Rendah,Maksimum,5x5,134.9195,4783.4263,-3445.3933
+6,citra_06,Poisson,Rendah,Minimum,5x5,134.9195,4081.0848,-2924.8298
+6,citra_06,Poisson,Rendah,Wiener,5x5,134.9195,354.2949,-162.5973
+6,citra_06,Poisson,Sedang,Median,3x3,526.6700,326.2110,38.0616
+6,citra_06,Poisson,Sedang,Maksimum,3x3,526.6700,3551.4872,-574.3288
+6,citra_06,Poisson,Sedang,Minimum,3x3,526.6700,2848.2113,-440.7962
+6,citra_06,Poisson,Sedang,Wiener,3x3,526.6700,253.2002,51.9243
+6,citra_06,Poisson,Sedang,Median,5x5,526.6700,605.7578,-15.0166
+6,citra_06,Poisson,Sedang,Maksimum,5x5,526.6700,7098.7388,-1247.8533
+6,citra_06,Poisson,Sedang,Minimum,5x5,526.6700,5244.6226,-895.8081
+6,citra_06,Poisson,Sedang,Wiener,5x5,526.6700,425.4290,19.2228
+6,citra_06,Poisson,Tinggi,Median,3x3,1636.4092,598.9485,63.3986
+6,citra_06,Poisson,Tinggi,Maksimum,3x3,1636.4092,6443.0259,-293.7295
+6,citra_06,Poisson,Tinggi,Minimum,3x3,1636.4092,5091.0679,-211.1122
+6,citra_06,Poisson,Tinggi,Wiener,3x3,1636.4092,497.8795,69.5749
+6,citra_06,Poisson,Tinggi,Median,5x5,1636.4092,763.2282,53.3596
+6,citra_06,Poisson,Tinggi,Maksimum,5x5,1636.4092,11811.1638,-621.7733
+6,citra_06,Poisson,Tinggi,Minimum,5x5,1636.4092,8147.6267,-397.8967
+6,citra_06,Poisson,Tinggi,Wiener,5x5,1636.4092,578.4591,64.6507
+6,citra_06,Speckle,Rendah,Median,3x3,140.9504,227.5710,-61.4546
+6,citra_06,Speckle,Rendah,Maksimum,3x3,140.9504,2393.8559,-1598.3671
+6,citra_06,Speckle,Rendah,Minimum,3x3,140.9504,2007.7126,-1324.4103
+6,citra_06,Speckle,Rendah,Wiener,3x3,140.9504,168.7726,-19.7390
+6,citra_06,Speckle,Rendah,Median,5x5,140.9504,554.4915,-293.3946
+6,citra_06,Speckle,Rendah,Maksimum,5x5,140.9504,4951.2436,-3412.7551
+6,citra_06,Speckle,Rendah,Minimum,5x5,140.9504,3948.2303,-2701.1480
+6,citra_06,Speckle,Rendah,Wiener,5x5,140.9504,358.0819,-154.0481
+6,citra_06,Speckle,Sedang,Median,3x3,670.1661,361.7372,46.0228
+6,citra_06,Speckle,Sedang,Maksimum,3x3,670.1661,3887.7425,-480.1162
+6,citra_06,Speckle,Sedang,Minimum,3x3,670.1661,3135.6991,-367.8988
+6,citra_06,Speckle,Sedang,Wiener,3x3,670.1661,305.7093,54.3831
+6,citra_06,Speckle,Sedang,Median,5x5,670.1661,630.5481,5.9117
+6,citra_06,Speckle,Sedang,Maksimum,5x5,670.1661,7778.9488,-1060.7493
+6,citra_06,Speckle,Sedang,Minimum,5x5,670.1661,5385.9522,-703.6742
+6,citra_06,Speckle,Sedang,Wiener,5x5,670.1661,458.7036,31.5538
+6,citra_06,Speckle,Tinggi,Median,3x3,1830.0975,628.0827,65.6804
+6,citra_06,Speckle,Tinggi,Maksimum,3x3,1830.0975,6248.3769,-241.4232
+6,citra_06,Speckle,Tinggi,Minimum,3x3,1830.0975,6146.6572,-235.8650
+6,citra_06,Speckle,Tinggi,Wiener,3x3,1830.0975,624.4127,65.8809
+6,citra_06,Speckle,Tinggi,Median,5x5,1830.0975,778.3293,57.4706
+6,citra_06,Speckle,Tinggi,Maksimum,5x5,1830.0975,11515.1595,-529.2102
+6,citra_06,Speckle,Tinggi,Minimum,5x5,1830.0975,9434.6914,-415.5294
+6,citra_06,Speckle,Tinggi,Wiener,5x5,1830.0975,663.1123,63.7663
+7,citra_07,Gaussian,Rendah,Median,3x3,96.3671,248.0750,-157.4272
+7,citra_07,Gaussian,Rendah,Maksimum,3x3,96.3671,1590.0680,-1550.0118
+7,citra_07,Gaussian,Rendah,Minimum,3x3,96.3671,1525.0387,-1482.5309
+7,citra_07,Gaussian,Rendah,Wiener,3x3,96.3671,126.6748,-31.4503
+7,citra_07,Gaussian,Rendah,Median,5x5,96.3671,454.4593,-371.5919
+7,citra_07,Gaussian,Rendah,Maksimum,5x5,96.3671,2944.7231,-2955.7358
+7,citra_07,Gaussian,Rendah,Minimum,5x5,96.3671,2598.1085,-2596.0542
+7,citra_07,Gaussian,Rendah,Wiener,5x5,96.3671,225.3382,-133.8332
+7,citra_07,Gaussian,Sedang,Median,3x3,546.4790,348.0416,36.3120
+7,citra_07,Gaussian,Sedang,Maksimum,3x3,546.4790,2880.5206,-427.1055
+7,citra_07,Gaussian,Sedang,Minimum,3x3,546.4790,2380.1517,-335.5432
+7,citra_07,Gaussian,Sedang,Wiener,3x3,546.4790,240.1863,56.0484
+7,citra_07,Gaussian,Sedang,Median,5x5,546.4790,482.0590,11.7882
+7,citra_07,Gaussian,Sedang,Maksimum,5x5,546.4790,5108.8400,-834.8649
+7,citra_07,Gaussian,Sedang,Minimum,5x5,546.4790,3893.3193,-612.4372
+7,citra_07,Gaussian,Sedang,Wiener,5x5,546.4790,313.3283,42.6642
+7,citra_07,Gaussian,Tinggi,Median,3x3,1565.9911,575.7585,63.2336
+7,citra_07,Gaussian,Tinggi,Maksimum,3x3,1565.9911,6003.8785,-283.3916
+7,citra_07,Gaussian,Tinggi,Minimum,3x3,1565.9911,3840.7941,-145.2628
+7,citra_07,Gaussian,Tinggi,Wiener,3x3,1565.9911,488.4503,68.8089
+7,citra_07,Gaussian,Tinggi,Median,5x5,1565.9911,573.6478,63.3684
+7,citra_07,Gaussian,Tinggi,Maksimum,5x5,1565.9911,9966.2234,-536.4164
+7,citra_07,Gaussian,Tinggi,Minimum,5x5,1565.9911,5796.8297,-270.1700
+7,citra_07,Gaussian,Tinggi,Wiener,5x5,1565.9911,472.2808,69.8414
+7,citra_07,Salt & Pepper,Rendah,Median,3x3,455.0022,232.1700,48.9739
+7,citra_07,Salt & Pepper,Rendah,Maksimum,3x3,455.0022,4173.1957,-817.1813
+7,citra_07,Salt & Pepper,Rendah,Minimum,3x3,455.0022,2105.8394,-362.8196
+7,citra_07,Salt & Pepper,Rendah,Wiener,3x3,455.0022,472.1244,-3.7631
+7,citra_07,Salt & Pepper,Rendah,Median,5x5,455.0022,460.7708,-1.2678
+7,citra_07,Salt & Pepper,Rendah,Maksimum,5x5,455.0022,9480.6330,-1983.6453
+7,citra_07,Salt & Pepper,Rendah,Minimum,5x5,455.0022,4079.3567,-796.5575
+7,citra_07,Salt & Pepper,Rendah,Wiener,5x5,455.0022,436.7545,4.0105
+7,citra_07,Salt & Pepper,Sedang,Median,3x3,1381.2420,247.5095,82.0807
+7,citra_07,Salt & Pepper,Sedang,Maksimum,3x3,1381.2420,9255.6417,-570.0956
+7,citra_07,Salt & Pepper,Sedang,Minimum,3x3,1381.2420,3713.6828,-168.8655
+7,citra_07,Salt & Pepper,Sedang,Wiener,3x3,1381.2420,888.2874,35.6892
+7,citra_07,Salt & Pepper,Sedang,Median,5x5,1381.2420,466.9729,66.1918
+7,citra_07,Salt & Pepper,Sedang,Maksimum,5x5,1381.2420,19440.0964,-1307.4359
+7,citra_07,Salt & Pepper,Sedang,Minimum,5x5,1381.2420,7093.7322,-413.5763
+7,citra_07,Salt & Pepper,Sedang,Wiener,5x5,1381.2420,612.4837,55.6570
+7,citra_07,Salt & Pepper,Tinggi,Median,3x3,2733.7784,276.9156,89.8706
+7,citra_07,Salt & Pepper,Tinggi,Maksimum,3x3,2733.7784,15306.3571,-459.8975
+7,citra_07,Salt & Pepper,Tinggi,Minimum,3x3,2733.7784,5527.6401,-102.1978
+7,citra_07,Salt & Pepper,Tinggi,Wiener,3x3,2733.7784,1222.1195,55.2956
+7,citra_07,Salt & Pepper,Tinggi,Median,5x5,2733.7784,477.2345,82.5430
+7,citra_07,Salt & Pepper,Tinggi,Maksimum,5x5,2733.7784,27357.1840,-900.7097
+7,citra_07,Salt & Pepper,Tinggi,Minimum,5x5,2733.7784,9311.0354,-240.5922
+7,citra_07,Salt & Pepper,Tinggi,Wiener,5x5,2733.7784,832.7403,69.5389
+7,citra_07,Poisson,Rendah,Median,3x3,100.7069,249.7387,-147.9857
+7,citra_07,Poisson,Rendah,Maksimum,3x3,100.7069,1656.9968,-1545.3660
+7,citra_07,Poisson,Rendah,Minimum,3x3,100.7069,1497.5499,-1387.0383
+7,citra_07,Poisson,Rendah,Wiener,3x3,100.7069,127.1460,-26.2535
+7,citra_07,Poisson,Rendah,Median,5x5,100.7069,457.2783,-354.0686
+7,citra_07,Poisson,Rendah,Maksimum,5x5,100.7069,3134.6791,-3012.6762
+7,citra_07,Poisson,Rendah,Minimum,5x5,100.7069,2508.8267,-2391.2168
+7,citra_07,Poisson,Rendah,Wiener,5x5,100.7069,224.5034,-122.9276
+7,citra_07,Poisson,Sedang,Median,3x3,389.4684,315.4946,18.9935
+7,citra_07,Poisson,Sedang,Maksimum,3x3,389.4684,2508.9598,-544.2011
+7,citra_07,Poisson,Sedang,Minimum,3x3,389.4684,2102.1896,-439.7587
+7,citra_07,Poisson,Sedang,Wiener,3x3,389.4684,208.1927,46.5444
+7,citra_07,Poisson,Sedang,Median,5x5,389.4684,480.1083,-23.2727
+7,citra_07,Poisson,Sedang,Maksimum,5x5,389.4684,4697.0752,-1106.0221
+7,citra_07,Poisson,Sedang,Minimum,5x5,389.4684,3416.6958,-777.2716
+7,citra_07,Poisson,Sedang,Wiener,5x5,389.4684,284.5687,26.9341
+7,citra_07,Poisson,Tinggi,Median,3x3,1206.8128,515.7381,57.2644
+7,citra_07,Poisson,Tinggi,Maksimum,3x3,1206.8128,4617.0770,-282.5844
+7,citra_07,Poisson,Tinggi,Minimum,3x3,1206.8128,3757.9359,-211.3934
+7,citra_07,Poisson,Tinggi,Wiener,3x3,1206.8128,428.0256,64.5326
+7,citra_07,Poisson,Tinggi,Median,5x5,1206.8128,585.5230,51.4819
+7,citra_07,Poisson,Tinggi,Maksimum,5x5,1206.8128,8243.1823,-583.0539
+7,citra_07,Poisson,Tinggi,Minimum,5x5,1206.8128,5614.3801,-365.2238
+7,citra_07,Poisson,Tinggi,Wiener,5x5,1206.8128,427.2963,64.5930
+7,citra_07,Speckle,Rendah,Median,3x3,102.5522,250.1224,-143.8975
+7,citra_07,Speckle,Rendah,Maksimum,3x3,102.5522,1660.5669,-1519.2399
+7,citra_07,Speckle,Rendah,Minimum,3x3,102.5522,1487.5954,-1350.5731
+7,citra_07,Speckle,Rendah,Wiener,3x3,102.5522,128.7366,-25.5327
+7,citra_07,Speckle,Rendah,Median,5x5,102.5522,458.8705,-347.4505
+7,citra_07,Speckle,Rendah,Maksimum,5x5,102.5522,3161.5729,-2982.8898
+7,citra_07,Speckle,Rendah,Minimum,5x5,102.5522,2455.6277,-2294.5137
+7,citra_07,Speckle,Rendah,Wiener,5x5,102.5522,225.5975,-119.9830
+7,citra_07,Speckle,Sedang,Median,3x3,473.8930,336.6190,28.9673
+7,citra_07,Speckle,Sedang,Maksimum,3x3,473.8930,2564.9914,-441.2596
+7,citra_07,Speckle,Sedang,Minimum,3x3,473.8930,2382.9448,-402.8445
+7,citra_07,Speckle,Sedang,Wiener,3x3,473.8930,253.5635,46.4935
+7,citra_07,Speckle,Sedang,Median,5x5,473.8930,495.6477,-4.5906
+7,citra_07,Speckle,Sedang,Maksimum,5x5,473.8930,4818.0909,-916.7044
+7,citra_07,Speckle,Sedang,Minimum,5x5,473.8930,3745.6705,-690.4043
+7,citra_07,Speckle,Sedang,Wiener,5x5,473.8930,313.6417,33.8159
+7,citra_07,Speckle,Tinggi,Median,3x3,1287.9111,514.1088,60.0820
+7,citra_07,Speckle,Tinggi,Maksimum,3x3,1287.9111,3962.7556,-207.6886
+7,citra_07,Speckle,Tinggi,Minimum,3x3,1287.9111,4760.0180,-269.5921
+7,citra_07,Speckle,Tinggi,Wiener,3x3,1287.9111,542.9747,57.8407
+7,citra_07,Speckle,Tinggi,Median,5x5,1287.9111,581.5526,54.8453
+7,citra_07,Speckle,Tinggi,Maksimum,5x5,1287.9111,7093.7920,-450.7983
+7,citra_07,Speckle,Tinggi,Minimum,5x5,1287.9111,7192.8472,-458.4894
+7,citra_07,Speckle,Tinggi,Wiener,5x5,1287.9111,522.3776,59.4399
+8,citra_08,Gaussian,Rendah,Median,3x3,99.9039,534.4734,-434.9873
+8,citra_08,Gaussian,Rendah,Maksimum,3x3,99.9039,2541.0574,-2443.5007
+8,citra_08,Gaussian,Rendah,Minimum,3x3,99.9039,2183.7573,-2085.8571
+8,citra_08,Gaussian,Rendah,Wiener,3x3,99.9039,343.9118,-244.2424
+8,citra_08,Gaussian,Rendah,Median,5x5,99.9039,819.7998,-720.5881
+8,citra_08,Gaussian,Rendah,Maksimum,5x5,99.9039,4253.0420,-4157.1314
+8,citra_08,Gaussian,Rendah,Minimum,5x5,99.9039,3446.6900,-3350.0041
+8,citra_08,Gaussian,Rendah,Wiener,5x5,99.9039,531.6179,-432.1290
+8,citra_08,Gaussian,Sedang,Median,3x3,608.1086,628.7174,-3.3890
+8,citra_08,Gaussian,Sedang,Maksimum,3x3,608.1086,3919.2416,-544.4970
+8,citra_08,Gaussian,Sedang,Minimum,3x3,608.1086,3528.5791,-480.2548
+8,citra_08,Gaussian,Sedang,Wiener,3x3,608.1086,445.1946,26.7903
+8,citra_08,Gaussian,Sedang,Median,5x5,608.1086,825.1557,-35.6922
+8,citra_08,Gaussian,Sedang,Maksimum,5x5,608.1086,6612.1836,-987.3361
+8,citra_08,Gaussian,Sedang,Minimum,5x5,608.1086,5630.3609,-825.8809
+8,citra_08,Gaussian,Sedang,Wiener,5x5,608.1086,602.5402,0.9157
+8,citra_08,Gaussian,Tinggi,Median,3x3,1816.3684,865.8613,52.3301
+8,citra_08,Gaussian,Tinggi,Maksimum,3x3,1816.3684,7018.7831,-286.4185
+8,citra_08,Gaussian,Tinggi,Minimum,3x3,1816.3684,6026.0909,-231.7659
+8,citra_08,Gaussian,Tinggi,Wiener,3x3,1816.3684,675.6713,62.8010
+8,citra_08,Gaussian,Tinggi,Median,5x5,1816.3684,901.4996,50.3680
+8,citra_08,Gaussian,Tinggi,Maksimum,5x5,1816.3684,11282.2726,-521.1445
+8,citra_08,Gaussian,Tinggi,Minimum,5x5,1816.3684,9064.9921,-399.0723
+8,citra_08,Gaussian,Tinggi,Wiener,5x5,1816.3684,723.1127,60.1891
+8,citra_08,Salt & Pepper,Rendah,Median,3x3,389.1542,526.9644,-35.4128
+8,citra_08,Salt & Pepper,Rendah,Maksimum,3x3,389.1542,4193.9040,-977.6973
+8,citra_08,Salt & Pepper,Rendah,Minimum,3x3,389.1542,2861.0489,-635.1968
+8,citra_08,Salt & Pepper,Rendah,Wiener,3x3,389.1542,581.8536,-49.5175
+8,citra_08,Salt & Pepper,Rendah,Median,5x5,389.1542,830.9527,-113.5279
+8,citra_08,Salt & Pepper,Rendah,Maksimum,5x5,389.1542,8352.2177,-2046.2491
+8,citra_08,Salt & Pepper,Rendah,Minimum,5x5,389.1542,5208.8105,-1238.4954
+8,citra_08,Salt & Pepper,Rendah,Wiener,5x5,389.1542,638.4398,-64.0583
+8,citra_08,Salt & Pepper,Sedang,Median,3x3,1152.6676,547.7177,52.4826
+8,citra_08,Salt & Pepper,Sedang,Maksimum,3x3,1152.6676,7585.5031,-558.0824
+8,citra_08,Salt & Pepper,Sedang,Minimum,3x3,1152.6676,4686.5104,-306.5795
+8,citra_08,Salt & Pepper,Sedang,Wiener,3x3,1152.6676,842.7511,26.8869
+8,citra_08,Salt & Pepper,Sedang,Median,5x5,1152.6676,837.5815,27.3354
+8,citra_08,Salt & Pepper,Sedang,Maksimum,5x5,1152.6676,14852.7242,-1188.5522
+8,citra_08,Salt & Pepper,Sedang,Minimum,5x5,1152.6676,8636.9515,-649.3011
+8,citra_08,Salt & Pepper,Sedang,Wiener,5x5,1152.6676,771.0411,33.1081
+8,citra_08,Salt & Pepper,Tinggi,Median,3x3,2281.9721,587.6364,74.2487
+8,citra_08,Salt & Pepper,Tinggi,Maksimum,3x3,2281.9721,11672.3296,-411.5019
+8,citra_08,Salt & Pepper,Tinggi,Minimum,3x3,2281.9721,6898.4079,-202.3003
+8,citra_08,Salt & Pepper,Tinggi,Wiener,3x3,2281.9721,1099.3976,51.8225
+8,citra_08,Salt & Pepper,Tinggi,Median,5x5,2281.9721,850.8307,62.7151
+8,citra_08,Salt & Pepper,Tinggi,Maksimum,5x5,2281.9721,20022.5282,-777.4221
+8,citra_08,Salt & Pepper,Tinggi,Minimum,5x5,2281.9721,11411.3914,-400.0671
+8,citra_08,Salt & Pepper,Tinggi,Wiener,5x5,2281.9721,926.6353,59.3932
+8,citra_08,Poisson,Rendah,Median,3x3,135.1815,541.1373,-300.3042
+8,citra_08,Poisson,Rendah,Maksimum,3x3,135.1815,2772.3367,-1950.8254
+8,citra_08,Poisson,Rendah,Minimum,3x3,135.1815,2179.3887,-1512.1944
+8,citra_08,Poisson,Rendah,Wiener,3x3,135.1815,348.1282,-157.5265
+8,citra_08,Poisson,Rendah,Median,5x5,135.1815,818.3295,-505.3561
+8,citra_08,Poisson,Rendah,Maksimum,5x5,135.1815,4757.3878,-3419.2593
+8,citra_08,Poisson,Rendah,Minimum,5x5,135.1815,3363.4565,-2388.1040
+8,citra_08,Poisson,Rendah,Wiener,5x5,135.1815,528.9645,-291.2995
+8,citra_08,Poisson,Sedang,Median,3x3,529.5261,619.1667,-16.9285
+8,citra_08,Poisson,Sedang,Maksimum,3x3,529.5261,4017.8759,-658.7682
+8,citra_08,Poisson,Sedang,Minimum,3x3,529.5261,3031.7249,-472.5355
+8,citra_08,Poisson,Sedang,Wiener,3x3,529.5261,428.4467,19.0887
+8,citra_08,Poisson,Sedang,Median,5x5,529.5261,827.2839,-56.2310
+8,citra_08,Poisson,Sedang,Maksimum,5x5,529.5261,6999.0444,-1221.7562
+8,citra_08,Poisson,Sedang,Minimum,5x5,529.5261,4663.9102,-780.7706
+8,citra_08,Poisson,Sedang,Wiener,5x5,529.5261,574.5306,-8.4990
+8,citra_08,Poisson,Tinggi,Median,3x3,1661.8885,867.1333,47.8224
+8,citra_08,Poisson,Tinggi,Maksimum,3x3,1661.8885,6964.1022,-319.0475
+8,citra_08,Poisson,Tinggi,Minimum,3x3,1661.8885,5284.6798,-217.9924
+8,citra_08,Poisson,Tinggi,Wiener,3x3,1661.8885,659.7362,60.3020
+8,citra_08,Poisson,Tinggi,Median,5x5,1661.8885,934.4867,43.7696
+8,citra_08,Poisson,Tinggi,Maksimum,5x5,1661.8885,11552.1004,-595.1189
+8,citra_08,Poisson,Tinggi,Minimum,5x5,1661.8885,7792.0276,-368.8659
+8,citra_08,Poisson,Tinggi,Wiener,5x5,1661.8885,696.2152,58.1070
+8,citra_08,Speckle,Rendah,Median,3x3,136.1288,541.7964,-298.0028
+8,citra_08,Speckle,Rendah,Maksimum,3x3,136.1288,2856.3389,-1998.2621
+8,citra_08,Speckle,Rendah,Minimum,3x3,136.1288,2103.9123,-1445.5307
+8,citra_08,Speckle,Rendah,Wiener,3x3,136.1288,347.8391,-155.5220
+8,citra_08,Speckle,Rendah,Median,5x5,136.1288,819.7426,-502.1816
+8,citra_08,Speckle,Rendah,Maksimum,5x5,136.1288,4956.5003,-3541.0375
+8,citra_08,Speckle,Rendah,Minimum,5x5,136.1288,3202.5378,-2252.5793
+8,citra_08,Speckle,Rendah,Wiener,5x5,136.1288,523.8530,-284.8216
+8,citra_08,Speckle,Sedang,Median,3x3,650.2656,646.7877,0.5348
+8,citra_08,Speckle,Sedang,Maksimum,3x3,650.2656,4443.5428,-583.3428
+8,citra_08,Speckle,Sedang,Minimum,3x3,650.2656,3158.0853,-385.6609
+8,citra_08,Speckle,Sedang,Wiener,3x3,650.2656,464.6735,28.5410
+8,citra_08,Speckle,Sedang,Median,5x5,650.2656,845.1947,-29.9768
+8,citra_08,Speckle,Sedang,Maksimum,5x5,650.2656,7728.9061,-1088.5769
+8,citra_08,Speckle,Sedang,Minimum,5x5,650.2656,4748.8204,-630.2894
+8,citra_08,Speckle,Sedang,Wiener,5x5,650.2656,583.4879,10.2693
+8,citra_08,Speckle,Tinggi,Median,3x3,1791.1793,869.9843,51.4295
+8,citra_08,Speckle,Tinggi,Maksimum,3x3,1791.1793,6833.5841,-281.5131
+8,citra_08,Speckle,Tinggi,Minimum,3x3,1791.1793,5969.3547,-233.2639
+8,citra_08,Speckle,Tinggi,Wiener,3x3,1791.1793,750.3631,58.1079
+8,citra_08,Speckle,Tinggi,Median,5x5,1791.1793,932.4082,47.9445
+8,citra_08,Speckle,Tinggi,Maksimum,5x5,1791.1793,11279.8861,-529.7463
+8,citra_08,Speckle,Tinggi,Minimum,5x5,1791.1793,8842.8507,-393.6888
+8,citra_08,Speckle,Tinggi,Wiener,5x5,1791.1793,747.5189,58.2667
+9,citra_09,Gaussian,Rendah,Median,3x3,99.7346,843.2758,-745.5199
+9,citra_09,Gaussian,Rendah,Maksimum,3x3,99.7346,3946.6234,-3857.1259
+9,citra_09,Gaussian,Rendah,Minimum,3x3,99.7346,3223.2284,-3131.8059
+9,citra_09,Gaussian,Rendah,Wiener,3x3,99.7346,507.5588,-408.9095
+9,citra_09,Gaussian,Rendah,Median,5x5,99.7346,1117.1968,-1020.1698
+9,citra_09,Gaussian,Rendah,Maksimum,5x5,99.7346,6514.0291,-6431.3637
+9,citra_09,Gaussian,Rendah,Minimum,5x5,99.7346,4903.1518,-4816.1997
+9,citra_09,Gaussian,Rendah,Wiener,5x5,99.7346,739.8417,-641.8105
+9,citra_09,Gaussian,Sedang,Median,3x3,615.4055,934.4341,-51.8404
+9,citra_09,Gaussian,Sedang,Maksimum,3x3,615.4055,5198.7367,-744.7660
+9,citra_09,Gaussian,Sedang,Minimum,3x3,615.4055,4723.7801,-667.5882
+9,citra_09,Gaussian,Sedang,Wiener,3x3,615.4055,614.3025,0.1792
+9,citra_09,Gaussian,Sedang,Median,5x5,615.4055,1138.1234,-84.9388
+9,citra_09,Gaussian,Sedang,Maksimum,5x5,615.4055,8645.3291,-1304.8183
+9,citra_09,Gaussian,Sedang,Minimum,5x5,615.4055,7525.1351,-1122.7929
+9,citra_09,Gaussian,Sedang,Wiener,5x5,615.4055,814.1701,-32.2982
+9,citra_09,Gaussian,Tinggi,Median,3x3,1851.6406,1176.7180,36.4500
+9,citra_09,Gaussian,Tinggi,Maksimum,3x3,1851.6406,7886.8518,-325.9386
+9,citra_09,Gaussian,Tinggi,Minimum,3x3,1851.6406,7656.5972,-313.5034
+9,citra_09,Gaussian,Tinggi,Wiener,3x3,1851.6406,857.2484,53.7033
+9,citra_09,Gaussian,Tinggi,Median,5x5,1851.6406,1226.9997,33.7345
+9,citra_09,Gaussian,Tinggi,Maksimum,5x5,1851.6406,12452.1707,-572.4939
+9,citra_09,Gaussian,Tinggi,Minimum,5x5,1851.6406,11680.9785,-530.8448
+9,citra_09,Gaussian,Tinggi,Wiener,5x5,1851.6406,958.7186,48.2233
+9,citra_09,Salt & Pepper,Rendah,Median,3x3,372.8306,844.7514,-126.5778
+9,citra_09,Salt & Pepper,Rendah,Maksimum,3x3,372.8306,4942.8466,-1225.7621
+9,citra_09,Salt & Pepper,Rendah,Minimum,3x3,372.8306,4246.6077,-1039.0180
+9,citra_09,Salt & Pepper,Rendah,Wiener,3x3,372.8306,686.5561,-84.1469
+9,citra_09,Salt & Pepper,Rendah,Median,5x5,372.8306,1126.0443,-202.0257
+9,citra_09,Salt & Pepper,Rendah,Maksimum,5x5,372.8306,8775.4897,-2253.7472
+9,citra_09,Salt & Pepper,Rendah,Minimum,5x5,372.8306,7418.6213,-1889.8102
+9,citra_09,Salt & Pepper,Rendah,Wiener,5x5,372.8306,807.2201,-116.5112
+9,citra_09,Salt & Pepper,Sedang,Median,3x3,1108.1673,875.0270,21.0384
+9,citra_09,Salt & Pepper,Sedang,Maksimum,3x3,1108.1673,7314.7866,-560.0797
+9,citra_09,Salt & Pepper,Sedang,Minimum,3x3,1108.1673,6451.3610,-482.1649
+9,citra_09,Salt & Pepper,Sedang,Wiener,3x3,1108.1673,937.7777,15.3758
+9,citra_09,Salt & Pepper,Sedang,Median,5x5,1108.1673,1138.7092,-2.7561
+9,citra_09,Salt & Pepper,Sedang,Maksimum,5x5,1108.1673,12922.8655,-1066.1476
+9,citra_09,Salt & Pepper,Sedang,Minimum,5x5,1108.1673,11534.9968,-940.9076
+9,citra_09,Salt & Pepper,Sedang,Wiener,5x5,1108.1673,952.0958,14.0837
+9,citra_09,Salt & Pepper,Tinggi,Median,3x3,2253.6462,936.7433,58.4343
+9,citra_09,Salt & Pepper,Tinggi,Maksimum,3x3,2253.6462,10212.7589,-353.1660
+9,citra_09,Salt & Pepper,Tinggi,Minimum,3x3,2253.6462,9440.4764,-318.8979
+9,citra_09,Salt & Pepper,Tinggi,Wiener,3x3,2253.6462,1210.6648,46.2797
+9,citra_09,Salt & Pepper,Tinggi,Median,5x5,2253.6462,1158.0175,48.6158
+9,citra_09,Salt & Pepper,Tinggi,Maksimum,5x5,2253.6462,16309.8209,-623.7081
+9,citra_09,Salt & Pepper,Tinggi,Minimum,5x5,2253.6462,15287.4697,-578.3438
+9,citra_09,Salt & Pepper,Tinggi,Wiener,5x5,2253.6462,1123.4625,50.1491
+9,citra_09,Poisson,Rendah,Median,3x3,158.5132,854.1553,-438.8545
+9,citra_09,Poisson,Rendah,Maksimum,3x3,158.5132,4229.0799,-2567.9675
+9,citra_09,Poisson,Rendah,Minimum,3x3,158.5132,3257.5767,-1955.0826
+9,citra_09,Poisson,Rendah,Wiener,3x3,158.5132,520.6161,-228.4371
+9,citra_09,Poisson,Rendah,Median,5x5,158.5132,1123.1036,-608.5238
+9,citra_09,Poisson,Rendah,Maksimum,5x5,158.5132,7121.3829,-4392.6127
+9,citra_09,Poisson,Rendah,Minimum,5x5,158.5132,4876.8111,-2976.5967
+9,citra_09,Poisson,Rendah,Wiener,5x5,158.5132,750.1415,-373.2361
+9,citra_09,Poisson,Sedang,Median,3x3,613.4726,943.5312,-53.8017
+9,citra_09,Poisson,Sedang,Maksimum,3x3,613.4726,5554.4078,-805.4044
+9,citra_09,Poisson,Sedang,Minimum,3x3,613.4726,4240.3359,-591.2022
+9,citra_09,Poisson,Sedang,Wiener,3x3,613.4726,617.0331,-0.5804
+9,citra_09,Poisson,Sedang,Median,5x5,613.4726,1155.2058,-88.3060
+9,citra_09,Poisson,Sedang,Maksimum,5x5,613.4726,9439.7315,-1438.7373
+9,citra_09,Poisson,Sedang,Minimum,5x5,613.4726,6399.8126,-943.2109
+9,citra_09,Poisson,Sedang,Wiener,5x5,613.4726,816.1253,-33.0337
+9,citra_09,Poisson,Tinggi,Median,3x3,1874.3242,1235.4969,34.0831
+9,citra_09,Poisson,Tinggi,Maksimum,3x3,1874.3242,8386.6599,-347.4498
+9,citra_09,Poisson,Tinggi,Minimum,3x3,1874.3242,6934.9223,-269.9959
+9,citra_09,Poisson,Tinggi,Wiener,3x3,1874.3242,875.1143,53.3104
+9,citra_09,Poisson,Tinggi,Median,5x5,1874.3242,1293.0085,31.0147
+9,citra_09,Poisson,Tinggi,Maksimum,5x5,1874.3242,13403.7426,-615.1240
+9,citra_09,Poisson,Tinggi,Minimum,5x5,1874.3242,10215.4016,-445.0179
+9,citra_09,Poisson,Tinggi,Wiener,5x5,1874.3242,972.7852,48.0994
+9,citra_09,Speckle,Rendah,Median,3x3,177.3202,860.4270,-385.2391
+9,citra_09,Speckle,Rendah,Maksimum,3x3,177.3202,4387.1294,-2374.1280
+9,citra_09,Speckle,Rendah,Minimum,3x3,177.3202,3200.3583,-1704.8467
+9,citra_09,Speckle,Rendah,Wiener,3x3,177.3202,525.5297,-196.3732
+9,citra_09,Speckle,Rendah,Median,5x5,177.3202,1128.9592,-536.6782
+9,citra_09,Speckle,Rendah,Maksimum,5x5,177.3202,7478.7063,-4117.6272
+9,citra_09,Speckle,Rendah,Minimum,5x5,177.3202,4713.7266,-2558.3129
+9,citra_09,Speckle,Rendah,Wiener,5x5,177.3202,752.9673,-324.6370
+9,citra_09,Speckle,Sedang,Median,3x3,828.0998,997.7248,-20.4836
+9,citra_09,Speckle,Sedang,Maksimum,3x3,828.0998,6181.0213,-646.4102
+9,citra_09,Speckle,Sedang,Minimum,3x3,828.0998,4533.0586,-447.4049
+9,citra_09,Speckle,Sedang,Wiener,3x3,828.0998,673.5303,18.6656
+9,citra_09,Speckle,Sedang,Median,5x5,828.0998,1189.1723,-43.6025
+9,citra_09,Speckle,Sedang,Maksimum,5x5,828.0998,10508.6779,-1169.0111
+9,citra_09,Speckle,Sedang,Minimum,5x5,828.0998,6669.2981,-705.3737
+9,citra_09,Speckle,Sedang,Wiener,5x5,828.0998,852.7893,-2.9815
+9,citra_09,Speckle,Tinggi,Median,3x3,2221.7314,1290.0593,41.9345
+9,citra_09,Speckle,Tinggi,Maksimum,3x3,2221.7314,8661.3694,-289.8477
+9,citra_09,Speckle,Tinggi,Minimum,3x3,2221.7314,8101.0628,-264.6284
+9,citra_09,Speckle,Tinggi,Wiener,3x3,2221.7314,1001.6729,54.9148
+9,citra_09,Speckle,Tinggi,Median,5x5,2221.7314,1324.7076,40.3750
+9,citra_09,Speckle,Tinggi,Maksimum,5x5,2221.7314,13815.5888,-521.8388
+9,citra_09,Speckle,Tinggi,Minimum,5x5,2221.7314,11855.4591,-433.6135
+9,citra_09,Speckle,Tinggi,Wiener,5x5,2221.7314,1053.3332,52.5895
+10,citra_10,Gaussian,Rendah,Median,3x3,99.7241,849.7592,-752.1104
+10,citra_10,Gaussian,Rendah,Maksimum,3x3,99.7241,5365.7616,-5280.6079
+10,citra_10,Gaussian,Rendah,Minimum,3x3,99.7241,3938.4769,-3849.3741
+10,citra_10,Gaussian,Rendah,Wiener,3x3,99.7241,589.2394,-490.8698
+10,citra_10,Gaussian,Rendah,Median,5x5,99.7241,1356.1341,-1259.8863
+10,citra_10,Gaussian,Rendah,Maksimum,5x5,99.7241,9350.1904,-9276.0611
+10,citra_10,Gaussian,Rendah,Minimum,5x5,99.7241,5911.7976,-5828.1547
+10,citra_10,Gaussian,Rendah,Wiener,5x5,99.7241,826.3342,-728.6206
+10,citra_10,Gaussian,Sedang,Median,3x3,605.1758,966.8108,-59.7570
+10,citra_10,Gaussian,Sedang,Maksimum,3x3,605.1758,6542.5963,-981.1068
+10,citra_10,Gaussian,Sedang,Minimum,3x3,605.1758,5488.5930,-806.9419
+10,citra_10,Gaussian,Sedang,Wiener,3x3,605.1758,703.6294,-16.2686
+10,citra_10,Gaussian,Sedang,Median,5x5,605.1758,1387.5693,-129.2837
+10,citra_10,Gaussian,Sedang,Maksimum,5x5,605.1758,11450.9064,-1792.1620
+10,citra_10,Gaussian,Sedang,Minimum,5x5,605.1758,8724.8019,-1341.6971
+10,citra_10,Gaussian,Sedang,Wiener,5x5,605.1758,934.3904,-54.3998
+10,citra_10,Gaussian,Tinggi,Median,3x3,1782.2000,1269.3626,28.7755
+10,citra_10,Gaussian,Tinggi,Maksimum,3x3,1782.2000,8972.7517,-403.4649
+10,citra_10,Gaussian,Tinggi,Minimum,3x3,1782.2000,8101.1791,-354.5606
+10,citra_10,Gaussian,Tinggi,Wiener,3x3,1782.2000,949.2015,46.7399
+10,citra_10,Gaussian,Tinggi,Median,5x5,1782.2000,1501.2481,15.7643
+10,citra_10,Gaussian,Tinggi,Maksimum,5x5,1782.2000,14645.8981,-721.7876
+10,citra_10,Gaussian,Tinggi,Minimum,5x5,1782.2000,12280.6086,-589.0702
+10,citra_10,Gaussian,Tinggi,Wiener,5x5,1782.2000,1136.7682,36.2155
+10,citra_10,Salt & Pepper,Rendah,Median,3x3,398.6213,858.6774,-115.4118
+10,citra_10,Salt & Pepper,Rendah,Maksimum,3x3,398.6213,6666.0843,-1572.2849
+10,citra_10,Salt & Pepper,Rendah,Minimum,3x3,398.6213,4619.2617,-1058.8094
+10,citra_10,Salt & Pepper,Rendah,Wiener,3x3,398.6213,773.9004,-94.1442
+10,citra_10,Salt & Pepper,Rendah,Median,5x5,398.6213,1369.7410,-243.6196
+10,citra_10,Salt & Pepper,Rendah,Maksimum,5x5,398.6213,11981.0805,-2905.6295
+10,citra_10,Salt & Pepper,Rendah,Minimum,5x5,398.6213,7480.1678,-1776.5096
+10,citra_10,Salt & Pepper,Rendah,Wiener,5x5,398.6213,919.1191,-130.5745
+10,citra_10,Salt & Pepper,Sedang,Median,3x3,1208.3252,907.6360,24.8848
+10,citra_10,Salt & Pepper,Sedang,Maksimum,3x3,1208.3252,9465.2497,-683.3363
+10,citra_10,Salt & Pepper,Sedang,Minimum,3x3,1208.3252,6567.4923,-443.5202
+10,citra_10,Salt & Pepper,Sedang,Wiener,3x3,1208.3252,1072.0334,11.2794
+10,citra_10,Salt & Pepper,Sedang,Median,5x5,1208.3252,1390.3229,-15.0620
+10,citra_10,Salt & Pepper,Sedang,Maksimum,5x5,1208.3252,16566.2462,-1271.0089
+10,citra_10,Salt & Pepper,Sedang,Minimum,5x5,1208.3252,10945.0294,-805.8016
+10,citra_10,Salt & Pepper,Sedang,Wiener,5x5,1208.3252,1129.9573,6.4857
+10,citra_10,Salt & Pepper,Tinggi,Median,3x3,2393.2957,1006.1011,57.9617
+10,citra_10,Salt & Pepper,Tinggi,Maksimum,3x3,2393.2957,12927.5617,-440.1573
+10,citra_10,Salt & Pepper,Tinggi,Minimum,3x3,2393.2957,8841.8941,-269.4443
+10,citra_10,Salt & Pepper,Tinggi,Wiener,3x3,2393.2957,1378.4730,42.4027
+10,citra_10,Salt & Pepper,Tinggi,Median,5x5,2393.2957,1427.4325,40.3570
+10,citra_10,Salt & Pepper,Tinggi,Maksimum,5x5,2393.2957,20376.2227,-751.3876
+10,citra_10,Salt & Pepper,Tinggi,Minimum,5x5,2393.2957,13673.0563,-471.3066
+10,citra_10,Salt & Pepper,Tinggi,Wiener,5x5,2393.2957,1362.2015,43.0826
+10,citra_10,Poisson,Rendah,Median,3x3,140.1516,867.7611,-519.1587
+10,citra_10,Poisson,Rendah,Maksimum,3x3,140.1516,5624.3591,-3913.0528
+10,citra_10,Poisson,Rendah,Minimum,3x3,140.1516,3921.3145,-2697.9085
+10,citra_10,Poisson,Rendah,Wiener,3x3,140.1516,596.6795,-325.7385
+10,citra_10,Poisson,Rendah,Median,5x5,140.1516,1369.8727,-877.4218
+10,citra_10,Poisson,Rendah,Maksimum,5x5,140.1516,10027.9139,-7055.0460
+10,citra_10,Poisson,Rendah,Minimum,5x5,140.1516,5785.5899,-4028.0931
+10,citra_10,Poisson,Rendah,Wiener,5x5,140.1516,830.9494,-492.8932
+10,citra_10,Poisson,Sedang,Median,3x3,531.7731,979.5125,-84.1974
+10,citra_10,Poisson,Sedang,Maksimum,3x3,531.7731,6701.3134,-1160.1828
+10,citra_10,Poisson,Sedang,Minimum,3x3,531.7731,4810.3014,-804.5778
+10,citra_10,Poisson,Sedang,Wiener,3x3,531.7731,685.7652,-28.9582
+10,citra_10,Poisson,Sedang,Median,5x5,531.7731,1415.8530,-166.2513
+10,citra_10,Poisson,Sedang,Maksimum,5x5,531.7731,11946.0060,-2146.4479
+10,citra_10,Poisson,Sedang,Minimum,5x5,531.7731,7237.3311,-1260.9810
+10,citra_10,Poisson,Sedang,Wiener,5x5,531.7731,913.4598,-71.7762
+10,citra_10,Poisson,Tinggi,Median,3x3,1626.0954,1298.0729,20.1724
+10,citra_10,Poisson,Tinggi,Maksimum,3x3,1626.0954,8875.1793,-445.7970
+10,citra_10,Poisson,Tinggi,Minimum,3x3,1626.0954,7127.4890,-338.3192
+10,citra_10,Poisson,Tinggi,Wiener,3x3,1626.0954,932.0597,42.6811
+10,citra_10,Poisson,Tinggi,Median,5x5,1626.0954,1586.1968,2.4536
+10,citra_10,Poisson,Tinggi,Maksimum,5x5,1626.0954,14816.7927,-811.1884
+10,citra_10,Poisson,Tinggi,Minimum,5x5,1626.0954,10514.9770,-546.6396
+10,citra_10,Poisson,Tinggi,Wiener,5x5,1626.0954,1117.6937,31.2652
+10,citra_10,Speckle,Rendah,Median,3x3,151.1247,881.4058,-483.2309
+10,citra_10,Speckle,Rendah,Maksimum,3x3,151.1247,5766.4242,-3715.6731
+10,citra_10,Speckle,Rendah,Minimum,3x3,151.1247,3816.3601,-2425.3055
+10,citra_10,Speckle,Rendah,Wiener,3x3,151.1247,600.8028,-297.5544
+10,citra_10,Speckle,Rendah,Median,5x5,151.1247,1381.3762,-814.0639
+10,citra_10,Speckle,Rendah,Maksimum,5x5,151.1247,10415.5510,-6792.0247
+10,citra_10,Speckle,Rendah,Minimum,5x5,151.1247,5522.7555,-3554.4363
+10,citra_10,Speckle,Rendah,Wiener,5x5,151.1247,833.3079,-451.4042
+10,citra_10,Speckle,Sedang,Median,3x3,679.1903,1047.6350,-54.2476
+10,citra_10,Speckle,Sedang,Maksimum,3x3,679.1903,7103.2400,-945.8394
+10,citra_10,Speckle,Sedang,Minimum,3x3,679.1903,4866.9603,-616.5827
+10,citra_10,Speckle,Sedang,Wiener,3x3,679.1903,731.0270,-7.6321
+10,citra_10,Speckle,Sedang,Median,5x5,679.1903,1485.2604,-118.6810
+10,citra_10,Speckle,Sedang,Maksimum,5x5,679.1903,12700.6261,-1769.9657
+10,citra_10,Speckle,Sedang,Minimum,5x5,679.1903,7057.4108,-939.0918
+10,citra_10,Speckle,Sedang,Wiener,5x5,679.1903,949.3629,-39.7786
+10,citra_10,Speckle,Tinggi,Median,3x3,1840.8305,1360.4824,26.0941
+10,citra_10,Speckle,Tinggi,Maksimum,3x3,1840.8305,8803.2167,-378.2198
+10,citra_10,Speckle,Tinggi,Minimum,3x3,1840.8305,7740.5382,-320.4916
+10,citra_10,Speckle,Tinggi,Wiener,3x3,1840.8305,1061.4635,42.3378
+10,citra_10,Speckle,Tinggi,Median,5x5,1840.8305,1681.3507,8.6635
+10,citra_10,Speckle,Tinggi,Maksimum,5x5,1840.8305,14796.5593,-703.7980
+10,citra_10,Speckle,Tinggi,Minimum,5x5,1840.8305,11063.0766,-500.9829
+10,citra_10,Speckle,Tinggi,Wiener,5x5,1840.8305,1199.0816,34.8619

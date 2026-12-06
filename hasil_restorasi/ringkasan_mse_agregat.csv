@@ -1,0 +1,5 @@
+noise,Median,Maksimum,Minimum,Wiener,mse_terendah
+Gaussian,689.7465,6337.8132,5157.0049,499.3606,Wiener
+Salt & Pepper,598.6255,11648.2925,7420.4719,796.6903,Median
+Poisson,699.3732,6473.0531,4756.0069,494.2952,Wiener
+Speckle,723.9864,6636.3970,5308.7327,552.2214,Wiener

@@ -1,0 +1,734 @@
+\documentclass[12pt,a4paper]{article}
+
+% =========================================================================
+% Paket Dasar, Bahasa, Tipografi, dan Tata Letak (Panduan Unila 2020)
+% =========================================================================
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[indonesian]{babel}
+\usepackage{mathptmx} % Times Roman 12 pt untuk teks dan matematika
+\usepackage[a4paper,top=3cm,bottom=3cm,right=3cm,left=4cm,headheight=15pt]{geometry}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+% Pengaturan pemenggalan kata, widow, dan orphan (Panduan Unila 2020)
+\widowpenalty=10000
+\clubpenalty=10000
+\brokenpenalty=10000
+\emergencystretch=1.5em
+\hyphenation{pro-ses kua-li-tas-nya me-ra-ta eks-trem meng-u-rut-kan di-po-tong sim-pan-gan ber-mo-tif meng-a-lah-kan ke-em-pat me-nye-bar-kan me-nang-kap me-nun-juk-kan ke-se-lu-ruh-an pe-ngem-ban-gan}
+
+% Indentasi alinea konsisten 1 cm dan spasi umum 1,5
+\setlength{\parindent}{1cm}
+\onehalfspacing
+
+% Penomoran halaman: angka Arab di kanan atas (1 spasi di atas sembir atas)
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Penamaan Bahasa Indonesia untuk label Gambar & Tabel
+\addto\captionsindonesian{%
+  \renewcommand{\figurename}{Gambar}%
+  \renewcommand{\tablename}{Tabel}%
+}
+
+% Gaya Caption Tabel & Gambar sesuai Panduan Unila 2020 (hal. 24-26)
+\DeclareCaptionLabelFormat{unilalabel}{#1 #2.}
+\captionsetup[table]{%
+  labelformat=unilalabel,
+  labelsep=space,
+  position=top,
+  singlelinecheck=false,
+  justification=raggedright,
+  font={normalsize,singlespacing},
+  skip=8pt
+}
+\captionsetup[figure]{%
+  labelformat=unilalabel,
+  labelsep=space,
+  position=bottom,
+  singlelinecheck=false,
+  justification=raggedright,
+  font={normalsize,singlespacing},
+  skip=8pt
+}
+
+% Format Bab (Angka Romawi, tengah, kapital, tebal, spasi tunggal)
+% Setiap Bab dimulai pada halaman baru dan nomor halaman awal bab disembunyikan.
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\arabic{section}.\arabic{subsection}.\arabic{subsubsection}}
+
+\titleformat{\section}[block]
+  {\normalfont\normalsize\bfseries\singlespacing\centering}
+  {\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{12pt}{14pt}
+
+\newcommand{\bab}[1]{%
+  \clearpage
+  \thispagestyle{empty}%
+  \section{#1}%
+}
+
+\titleformat{\subsection}[block]
+  {\normalfont\normalsize\bfseries\singlespacing\raggedright}
+  {\thesubsection}{0.75em}{}
+\titlespacing*{\subsection}{0pt}{12pt}{6pt}
+
+\titleformat{\subsubsection}[block]
+  {\normalfont\normalsize\bfseries\singlespacing\raggedright}
+  {\thesubsubsection}{0.75em}{}
+\titlespacing*{\subsubsection}{0pt}{10pt}{4pt}
+
+% Makro untuk memuat PNG hasil eksperimen secara otomatis
+\newcommand{\gambarhasil}[3]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=#2,height=0.43\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{black!55}{black!3}{%
+      \begin{minipage}[c][5.0cm][c]{#2}
+        \centering\singlespacing\small
+        \textbf{[Placeholder Gambar: Menunggu Eksekusi Eksperimen]}\\[0.4em]
+        \texttt{\detokenize{#1}}\\[0.35em]
+        #3
+      \end{minipage}%
+    }%
+  }%
+}
+
+% Makro khusus untuk 10 grid perbandingan citra (2 gambar per halaman A4)
+\newcommand{\gambargridcitra}[2]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=\textwidth,height=0.37\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{black!55}{black!3}{%
+      \begin{minipage}[c][5.0cm][c]{0.95\textwidth}
+        \centering\singlespacing\small
+        \textbf{[Placeholder Grid Citra]}\\[0.4em]
+        \texttt{\detokenize{#1}} -- #2
+      \end{minipage}%
+    }%
+  }%
+}
+
+\begin{document}
+
+% =========================================================================
+% HALAMAN JUDUL / SAMPUL MAKALAH (Halaman 1: dihitung, nomor tidak dicetak)
+% =========================================================================
+\thispagestyle{empty}
+\begin{singlespacing}
+\begin{center}
+  \vspace*{0.6cm}
+  {\bfseries
+  ANALISIS PERBANDINGAN METODE FILTER RESTORASI CITRA DIGITAL\\
+  TERHADAP BERBAGAI TIPE DAN TINGKAT DERAU\\
+  MENGGUNAKAN \textit{MEAN SQUARED ERROR}\par}
+
+  \vspace{1.0cm}
+  \textit{Makalah Tugas Kelompok Mata Kuliah Pengolahan Citra Digital}
+
+  \vspace{1.5cm}
+  \includegraphics[width=3.8cm]{logo_unila.png}
+
+  \vspace{1.5cm}
+  Disusun Oleh:\\[0.8em]
+  \begin{tabular}{rll}
+    1. & Mahathir Muhammad & (NPM: 2255061001) \\[0.35em]
+    2. & Rio Andrew Permadi & (NPM: 2215061044) \\
+  \end{tabular}
+
+  \vfill
+  {\bfseries
+  PROGRAM STUDI TEKNIK INFORMATIKA\\
+  JURUSAN TEKNIK ELEKTRO\\
+  FAKULTAS TEKNIK\\
+  UNIVERSITAS LAMPUNG\\
+  BANDAR LAMPUNG\\
+  2026\par}
+\end{center}
+\end{singlespacing}
+\clearpage
+
+% =========================================================================
+% ABSTRAK (Halaman 2 berdiri sendiri, spasi tunggal, maks 250 kata)
+% =========================================================================
+\begin{center}
+  \textbf{ABSTRAK}
+\end{center}
+\vspace{8pt}
+
+\begin{singlespacing}
+\noindent
+Citra digital berwarna sering mengalami penurunan mutu akibat derau (\textit{noise}) selama proses perekaman gambar, kuantisasi, dan pengiriman data. Restorasi citra diperlukan untuk menekan gangguan tersebut tanpa merusak detail objek dan warna aslinya. Makalah ini membandingkan kinerja empat filter restorasi, yaitu \textit{median}, \textit{maksimum}, \textit{minimum}, dan \textit{Wiener}, yang diterapkan secara terpisah pada tiap kanal warna RGB. Pengujian dilakukan pada 10 foto kain dan kemeja batik berwarna 8-bit dalam ukuran aslinya ($480\times640$ dan $481\times640$ piksel). Setiap citra diberi empat tipe derau (\textit{Gaussian}, \textit{salt and pepper}, \textit{Poisson}, dan \textit{speckle}) pada tiga tingkat gangguan (rendah, sedang, dan tinggi) serta dipulihkan memakai dua ukuran jendela ($3\times3$ dan $5\times5$). Seluruh percobaan menghasilkan 120 citra berderau dan 960 citra restorasi yang diukur menggunakan \textit{Mean Squared Error} (MSE). Hasil pengujian menunjukkan filter \textit{median} $3\times3$ paling efektif meredam derau \textit{salt and pepper}, menurunkan MSE hingga $79{,}86\%$ ($2425{,}3$ menjadi $488{,}5$) pada tingkat tinggi. Untuk derau \textit{Gaussian}, \textit{Poisson}, dan \textit{speckle} tingkat sedang hingga tinggi, filter \textit{Wiener} $3\times3$ menghasilkan MSE terendah dengan penurunan masing-masing sebesar $64{,}14\%$, $61{,}72\%$, dan $58{,}99\%$ pada tingkat tinggi. Sebaliknya, pada tingkat rendah, seluruh filter menaikkan MSE akibat pengaburan tekstur rapat batik (\textit{over-smoothing}), sementara filter \textit{maksimum} dan \textit{minimum} memicu artefak pergeseran warna serta kecerahan ekstrem.
+
+\vspace{10pt}
+\noindent
+\textbf{Kata kunci:} citra RGB, derau citra, filter \textit{median}, filter \textit{Wiener}, \textit{Mean Squared Error}.
+\end{singlespacing}
+
+% =========================================================================
+% BAB I. PENDAHULUAN
+% =========================================================================
+\bab{PENDAHULUAN}
+
+\subsection{Latar Belakang}
+Pengolahan citra digital banyak diterapkan di berbagai bidang, seperti pencitraan medis, penginderaan jauh, pemeriksaan tekstil, dan visi komputer. Dalam praktiknya, foto berwarna yang direkam sensor kamera digital seperti \textit{Complementary Metal-Oxide Semiconductor} (CMOS) atau \textit{Charge-Coupled Device} (CCD) hampir selalu mengandung derau (\textit{noise}). Gangguan ini muncul akibat fluktuasi cahaya, panas komponen elektronik, kesalahan kuantisasi, atau gangguan saat pengiriman data~\cite{gonzalez2018}, \cite{foi2007}. Keberadaan derau menurunkan kejernihan visual, merusak warna, dan mengganggu proses lanjutan seperti deteksi tepi serta pengenalan pola.
+
+Setiap jenis derau memiliki sifat dan penyebab fisik yang berbeda. Derau \textit{Gaussian} berasal dari gangguan elektronik dan termal sensor yang menyebar merata ke seluruh piksel~\cite{gonzalez2018}. Derau \textit{salt and pepper} muncul sebagai titik hitam dan putih ekstrem akibat kerusakan bit atau gangguan sakelar sinyal~\cite{gonzalez2018}. Pada kondisi cahaya redup, kedatangan foton yang tidak menentu memunculkan derau \textit{Poisson} yang kekuatannya bergantung pada kecerahan sinyal~\cite{foi2007}, \cite{szeliski2010}. Sementara itu, pencitraan gelombang koheren seperti radar dan ultrasonografi menimbulkan derau \textit{speckle} yang bersifat multiplikatif sehingga makin kuat di area terang~\cite{lee1980}.
+
+Karena sifat tiap derau berbeda, tidak ada satu filter yang paling baik untuk semua kasus. Filter statistik urutan seperti \textit{median}, \textit{maksimum}, dan \textit{minimum} bekerja dengan mengurutkan nilai piksel di dalam sebuah jendela lokal. Di sisi lain, filter \textit{Wiener} menyesuaikan perataan gambar berdasarkan rata-rata dan varians lokal citra~\cite{gonzalez2018}, \cite{lim1990}. Pemilihan ukuran jendela juga menentukan ketajaman motif karena jendela yang terlalu lebar dapat mengaburkan detail halus~\cite{lee1980}. Oleh sebab itu, makalah ini menguji keempat metode filter tersebut secara langsung pada 10 foto warna RGB asli kain dan kemeja batik dengan ukuran jendela $3\times3$ dan $5\times5$, lalu mengevaluasinya secara visual dan kuantitatif memakai \textit{Mean Squared Error} (MSE).
+
+\subsection{Rumusan Masalah}
+Rumusan masalah dalam makalah ini adalah sebagai berikut:
+\begin{enumerate}[leftmargin=1.5cm,topsep=4pt,itemsep=2pt]
+  \item Bagaimana bentuk kerusakan visual dan warna yang ditimbulkan oleh derau \textit{Gaussian}, \textit{salt and pepper}, \textit{Poisson}, dan \textit{speckle} pada berbagai tingkat intensitas?
+  \item Bagaimana perbandingan kinerja filter \textit{median}, \textit{maksimum}, \textit{minimum}, dan \textit{Wiener} dalam memulihkan citra berwarna RGB dari keempat tipe derau tersebut?
+  \item Bagaimana pengaruh ukuran jendela $3\times3$ dan $5\times5$ terhadap nilai MSE serta ketajaman detail motif batik pada citra hasil restorasi?
+\end{enumerate}
+
+\subsection{Tujuan}
+Tujuan penulisan makalah dan pengujian ini adalah:
+\begin{enumerate}[leftmargin=1.5cm,topsep=4pt,itemsep=2pt]
+  \item Menjelaskan model matematis serta dampak visual dari derau \textit{Gaussian}, \textit{salt and pepper}, \textit{Poisson}, dan \textit{speckle} pada 10 citra berwarna RGB.
+  \item Menjelaskan cara kerja serta menerapkan restorasi citra per kanal warna menggunakan filter \textit{median}, \textit{maksimum}, \textit{minimum}, dan \textit{Wiener}.
+  \item Menganalisis perbandingan seluruh 10 citra hasil restorasi secara visual dan kuantitatif memakai nilai MSE pada ukuran jendela $3\times3$ dan $5\times5$.
+\end{enumerate}
+
+\subsection{Ruang Lingkup}
+Pengujian menggunakan 10 foto batik berwarna RGB 8-bit asli, yaitu \texttt{citra\_01.jpg} sampai \texttt{citra\_10.jpg}, tanpa konversi ke skala keabuan. Setiap piksel berada pada rentang intensitas $[0, 255]$ per kanal warna dengan dimensi asli maksimal $640$ piksel. Simulasi mencakup empat tipe derau pada tiga tingkat gangguan, yaitu rendah, sedang, dan tinggi. Pemulihan dibatasi pada empat filter (\textit{median}, \textit{maksimum}, \textit{minimum}, dan \textit{Wiener} adaptif lokal) dengan dua ukuran jendela, yakni $3\times3$ dan $5\times5$, yang diterapkan terpisah pada setiap kanal R, G, dan B. Evaluasi dihitung menggunakan nilai MSE tiga kanal terhadap citra asli.
+
+% =========================================================================
+% BAB II. TINJAUAN PUSTAKA
+% =========================================================================
+\bab{TINJAUAN PUSTAKA}
+
+\subsection{Akuisisi dan Model Degradasi Citra Digital}
+Citra digital warna RGB direpresentasikan sebagai larik tiga kanal berukuran $M \times N \times 3$, di mana setiap piksel $(x, y)$ memiliki nilai intensitas diskret untuk kanal merah (R), hijau (G), dan biru (B) pada rentang $[0, 255]$ untuk kedalaman 8-bit per kanal~\cite{gonzalez2018}. Selama proses perekaman oleh sensor dan konversi ke bentuk digital, citra asli sering mengalami penurunan mutu akibat pengaburan optik maupun tambahan derau acak.
+
+Gonzalez dan Woods~\cite{gonzalez2018} merumuskan model degradasi citra pada domain spasial untuk tiap kanal warna sebagai:
+\begin{equation}
+  g(x, y) = h(x, y) * f(x, y) + \eta(x, y),
+  \label{eq:degradasi_umum}
+\end{equation}
+dengan $g(x, y)$ adalah citra rusak yang diamati, $h(x, y)$ adalah fungsi peluruhan, $*$ adalah operasi konvolusi dua dimensi, dan $\eta(x, y)$ adalah derau acak. Jika kerusakan hanya berasal dari derau aditif tanpa kekaburan optik, Persamaan~\eqref{eq:degradasi_umum} menjadi $g(x, y) = f(x, y) + \eta(x, y)$. Pada derau yang bergantung pada sinyal atau bersifat multiplikatif, interaksi antara $f(x, y)$ dan derau mengikuti pola yang lebih kompleks~\cite{foi2007}, \cite{lee1980}. Restorasi citra bertujuan mengembalikan $g(x, y)$ sedekat mungkin dengan citra aslinya memakai model degradasi tersebut~\cite{gonzalez2018}.
+
+\subsection{Karakteristik Derau pada Citra Digital}
+
+\subsubsection{\textit{Gaussian Noise}}
+Derau \textit{Gaussian} muncul akibat fluktuasi acak rangkaian elektronik, penguat sinyal, dan panas sensor~\cite{gonzalez2018}, \cite{szeliski2010}. Derau ini bersifat aditif serta tidak bergantung pada nilai intensitas piksel asli. Fungsi kerapatan peluang (\textit{probability density function}, PDF) variabel acak $z$ mengikuti sebaran normal~\cite{gonzalez2018}:
+\begin{equation}
+  p(z) = \frac{1}{\sqrt{2\pi}\,\sigma} \exp\!\left( -\frac{(z - \mu)^2}{2\sigma^2} \right),
+  \label{eq:gaussian_pdf}
+\end{equation}
+dengan $\mu$ sebagai rata-rata (umumnya $\mu = 0$) dan $\sigma$ sebagai simpangan baku yang mengatur kekuatan derau. Secara visual, derau ini menimbulkan bintik halus yang tersebar merata di bagian gelap maupun terang citra.
+
+\subsubsection{\textit{Salt and Pepper Noise}}
+Derau \textit{salt and pepper} merupakan gangguan impulsif yang muncul akibat lonjakan sinyal mendadak, gangguan sakelar konversi, atau kerusakan bit saat transmisi~\cite{gonzalez2018}. Pada citra warna RGB, piksel yang terkena gangguan berubah serentak di ketiga kanalnya menjadi nilai ekstrem gelap $[0, 0, 0]$ atau putih $[255, 255, 255]$ sesuai fungsi peluang berikut~\cite{gonzalez2018}:
+\begin{equation}
+  p(z) =
+  \begin{cases}
+    P_a, & \text{untuk } z = a \text{ (piksel gelap / \textit{pepper})}, \\
+    P_b, & \text{untuk } z = b \text{ (piksel terang / \textit{salt})}, \\
+    0, & \text{lainnya},
+  \end{cases}
+  \label{eq:saltpepper_pdf}
+\end{equation}
+dengan $P = P_a + P_b$ sebagai total peluang piksel rusak. Piksel lain yang tidak terkena gangguan tetap menyimpan warna asli citra.
+
+\subsubsection{\textit{Poisson Noise}}
+Derau \textit{Poisson} atau \textit{shot noise} terjadi karena sifat acak kedatangan partikel foton pada sensor kamera, terutama saat cahaya redup~\cite{szeliski2010}. Varians derau ini sebanding dengan nilai intensitas sinyal piksel. Foi \textit{et al.}~\cite{foi2007} merumuskan model gabungan \textit{Poissonian-Gaussian} pada data mentah sensor sebagai:
+\begin{equation}
+  z(x) = y(x) + \sigma(y(x))\,\xi(x), \qquad \sigma^2(y(x)) = a\,y(x) + b,
+  \label{eq:poisson_foi}
+\end{equation}
+dengan $\xi(x)$ adalah derau acak berata-rata nol dan varians satu, $a\,y(x)$ adalah bagian \textit{Poisson} yang bergantung pada sinyal $y(x)$, dan $b$ adalah bagian \textit{Gaussian} tetap. Pembatasan rentang nilai piksel sensor juga memicu pemotongan nilai (\textit{clipping}) di batas gelap maupun terang~\cite{foi2007}. Secara praktis, fluktuasi absolut derau \textit{Poisson} tampak lebih besar di area terang, sedangkan rasio sinyal terhadap derau (SNR) lebih rendah di area gelap.
+
+\subsubsection{\textit{Speckle Noise}}
+Derau \textit{speckle} sering dijumpai pada citra radar dan ultrasonografi medis akibat pantulan gelombang koheren yang saling berinterferensi. Lee~\cite{lee1980} memodelkan derau ini secara multiplikatif:
+\begin{equation}
+  z_{i,j} = x_{i,j}\,u_{i,j},
+  \label{eq:speckle_lee}
+\end{equation}
+dengan $x_{i,j}$ adalah intensitas asli piksel dan $u_{i,j}$ adalah pengali acak berata-rata $1$ serta varians $\sigma_u^2$ (setara dengan $g = f + f\,\eta$). Menurut Lee~\cite{lee1980}, derau multiplikatif memiliki ciri khas bahwa area yang lebih terang mengandung butiran derau yang lebih kuat karena amplitudo derau ikut dikalikan dengan kecerahan sinyal.
+
+Tabel~\ref{tab:ringkasan_noise} merangkum sifat matematis dan penyebab fisik dari keempat jenis derau tersebut.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Ringkasan karakteristik model matematis dan sifat fisis empat tipe derau}
+  \label{tab:ringkasan_noise}
+  \singlespacing\small\setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{4.0cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{3.5cm}@{}}
+    \toprule
+    \textbf{Tipe Derau} & \textbf{Model Matematis} & \textbf{Sifat terhadap Sinyal} & \textbf{Sumber Fisik Utama} \\
+    \midrule
+    \textit{Gaussian} & $g = f + \eta,\; \eta \sim \mathcal{N}(0, \sigma^2)$ & Aditif, tidak bergantung sinyal & Panas sensor, rangkaian penguat \\
+    \addlinespace[4pt]
+    \textit{Salt \& Pepper} & $g \in \{0, 255\}$ dengan peluang $P$; lainnya $f$ & Impulsif bipolar pada piksel acak & Kerusakan bit transmisi, galat ADC \\
+    \addlinespace[4pt]
+    \textit{Poisson} & $\lambda_{\text{terukur}} \sim \mathcal{P}(\lambda f / 255)$ & Bergantung sinyal, varians $= \mu$ & Fluktuasi kuantum kedatangan foton \\
+    \addlinespace[4pt]
+    \textit{Speckle} & $g = f(1 + \eta),\; E[\eta]=0,\; \mathrm{Var}(\eta)=\sigma^2$ & Multiplikatif, kuat di area terang & Interferensi gelombang koheren (SAR, USG) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Metode Filter Restorasi Citra}
+
+\subsubsection{Filter Statistik Urutan (\textit{Median}, \textit{Maksimum}, dan \textit{Minimum})}
+Filter statistik urutan merupakan filter non-linear yang bekerja dengan mengurutkan nilai intensitas piksel dalam sebuah jendela lokal $S_{xy}$ berukuran $m \times n$ di sekitar piksel pusat $(x, y)$~\cite{gonzalez2018}. Pada citra berwarna RGB, operasi pengurutan dijalankan secara terpisah pada masing-masing kanal R, G, dan B. Tiga jenis filter yang digunakan dalam makalah ini adalah:
+
+\begin{enumerate}[leftmargin=1.3cm,topsep=4pt,itemsep=4pt]
+  \item \textbf{Filter \textit{Median}}: Mengganti nilai piksel pusat dengan nilai tengah dari data terurut dalam jendela $S_{xy}$~\cite{gonzalez2018}, \cite{szeliski2010}:
+  \begin{equation}
+    \hat{f}(x, y) = \operatorname{median}_{(s, t) \in S_{xy}} \{ g(s, t) \}.
+    \label{eq:filter_median}
+  \end{equation}
+  Karena titik ekstrem $0$ dan $255$ selalu berada di ujung urutan, filter \textit{median} sangat efektif membuang derau \textit{salt and pepper} sambil tetap menjaga tepi objek~\cite{gonzalez2018}.
+
+  \item \textbf{Filter \textit{Maksimum}}: Mengambil nilai tertinggi dalam jendela $S_{xy}$~\cite{gonzalez2018}:
+  \begin{equation}
+    \hat{f}(x, y) = \max_{(s, t) \in S_{xy}} \{ g(s, t) \}.
+    \label{eq:filter_maksimum}
+  \end{equation}
+  Filter ini efektif menghapus titik gelap tunggal (\textit{pepper}), tetapi membuat keseluruhan gambar menjadi jauh lebih terang dan memperlebar bintik putih (\textit{salt}). Pada citra RGB, pemilihan nilai maksimum secara terpisah di tiap kanal juga dapat menimbulkan artefak warna pastel terang.
+
+  \item \textbf{Filter \textit{Minimum}}: Mengambil nilai terendah dalam jendela $S_{xy}$~\cite{gonzalez2018}:
+  \begin{equation}
+    \hat{f}(x, y) = \min_{(s, t) \in S_{xy}} \{ g(s, t) \}.
+    \label{eq:filter_minimum}
+  \end{equation}
+  Filter ini dapat menghilangkan titik putih tunggal (\textit{salt}), tetapi menimbulkan penggelapan global pada citra, pergeseran rona warna menjadi kusam, dan memperbesar bercak hitam (\textit{pepper}).
+\end{enumerate}
+
+\subsubsection{Filter \textit{Wiener}}
+Filter \textit{Wiener} bekerja untuk meminimalkan nilai kesalahan kuadrat rata-rata (\textit{minimum mean square error}, MMSE) antara citra asli dan citra hasil pemulihan~\cite{gonzalez2018}, \cite{szeliski2010}. Pada implementasi spasial per kanal warna tanpa pengaburan optik, seperti dibahas oleh Lee~\cite{lee1980} dan Lim~\cite{lim1990} serta diterapkan pada pustaka \texttt{scipy.signal.wiener}~\cite{virtanen2020}, filter ini menyesuaikan keluarannya memakai rata-rata lokal $\mu_L$ dan varians lokal $\sigma_L^2$ pada jendela $m \times n$:
+\begin{equation}
+  \hat{f}(x, y) =
+  \begin{cases}
+    \mu_L + \dfrac{\sigma_L^2 - \nu^2}{\sigma_L^2}\bigl(g(x, y) - \mu_L\bigr), & \text{jika } \sigma_L^2 \ge \nu^2, \\[8pt]
+    \mu_L, & \text{jika } \sigma_L^2 < \nu^2,
+  \end{cases}
+  \label{eq:wiener_adaptif}
+\end{equation}
+dengan $\nu^2$ sebagai perkiraan varians derau global~\cite{lim1990}, \cite{virtanen2020}. Pola adaptasi ini bekerja dengan dua prinsip utama~\cite{gonzalez2018}, \cite{lee1980}:
+\begin{itemize}[leftmargin=1.3cm,topsep=4pt,itemsep=2pt]
+  \item Pada bidang polos yang datar ($\sigma_L^2 \approx \nu^2$), nilai bobot mendekati $0$ sehingga piksel diratakan menuju $\mu_L$ untuk meredam derau.
+  \item Pada area tepi atau motif kontras tinggi ($\sigma_L^2 \gg \nu^2$), nilai bobot mendekati $1$ sehingga nilai piksel $g(x, y)$ dipertahankan agar detail gambar dan warnanya tetap tajam~\cite{gonzalez2018}, \cite{lee1980}.
+\end{itemize}
+
+\subsubsection{Pengaruh Ukuran Jendela (\texorpdfstring{$3\times3$}{3x3} dan \texorpdfstring{$5\times5$}{5x5})}
+Ukuran jendela menentukan jumlah piksel tetangga yang dihitung pada setiap langkah. Lee~\cite{lee1980} menjelaskan bahwa jendela yang terlalu kecil kurang kuat meredam derau berat karena sampelnya sedikit. Sebaliknya, jendela yang terlalu besar melampaui ukuran detail citra sehingga mengaburkan garis tipis dan sudut objek. Perbandingan antara jendela $3\times3$ (9 piksel) dan $5\times5$ (25 piksel) digunakan untuk melihat keseimbangan antara peredaman derau dan ketajaman motif.
+
+\subsection{Evaluasi Kuantitatif Menggunakan \textit{Mean Squared Error} (MSE)}
+Tingkat kemiripan antara citra warna hasil pemulihan $\hat{f}(x, y)$ dan citra warna asli $f(x, y)$ berukuran $M \times N \times 3$ diukur memakai \textit{Mean Squared Error} (MSE) melintasi seluruh piksel dan seluruh kanal warna~\cite{gonzalez2018}:
+\begin{equation}
+  \mathrm{MSE} = \frac{1}{3MN} \sum_{c=1}^{3} \sum_{x=0}^{M-1} \sum_{y=0}^{N-1} \bigl[ f_c(x, y) - \hat{f}_c(x, y) \bigr]^2.
+  \label{eq:mse}
+\end{equation}
+Nilai MSE yang makin kecil berarti selisih kuadrat rata-rata terhadap citra asli makin rendah, dan $\mathrm{MSE} = 0$ menunjukkan citra pulih sempurna. Namun, Gonzalez dan Woods~\cite{gonzalez2018} mengingatkan bahwa MSE sensitif terhadap pengaburan tepi maupun pergeseran kecerahan, sehingga penilaian MSE tetap harus dipadukan dengan pengamatan visual secara langsung.
+
+% =========================================================================
+% BAB III. METODE EKSPERIMEN
+% =========================================================================
+\bab{METODE EKSPERIMEN}
+
+\subsection{Lingkungan Komputasi dan Akuisisi Citra}
+Eksperimen dijalankan memakai bahasa pemrograman Python di Jupyter Notebook (\textit{uv}) dengan pustaka \texttt{NumPy}, \texttt{SciPy}~\cite{virtanen2020}, \texttt{scikit-image}~\cite{vanderwalt2014}, \texttt{Pillow}, dan \texttt{Matplotlib}. Data uji terdiri atas 10 foto kemeja dan kain batik berwarna asli (\texttt{citra\_01.jpg} sampai \texttt{citra\_10.jpg}) dengan variasi warna, kontras, serta motif halus yang beragam.
+
+Semua foto dimuat langsung dalam format warna RGB 8-bit bernilai $[0, 255]$ per kanal tanpa diubah ke skala keabuan. Orientasi tampilan diperbaiki memakai metadata EXIF, sedangkan batas sisi terpanjang diset maksimal $640$ piksel agar dimensi asli seluruh foto tetap utuh ($480 \times 640$ dan $481 \times 640$ piksel). Daftar lengkap 10 citra uji disajikan pada Tabel~\ref{tab:daftar_citra}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Daftar 10 citra uji hasil akuisisi dalam format warna RGB 8-bit asli}
+  \label{tab:daftar_citra}
+  \singlespacing\small\setlength{\tabcolsep}{5pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}cllc@{}}
+    \toprule
+    \textbf{No.} & \textbf{Nama Berkas Citra} & \textbf{Objek / Karakteristik Visual} & \textbf{Dimensi ($\text{L} \times \text{T} \times \text{C}$)} \\
+    \midrule
+    1  & \texttt{citra\_01.jpg} & Kemeja batik putih bermotif burung           & $480 \times 640 \times 3$ \\
+    2  & \texttt{citra\_02.jpg} & Kemeja batik gelap bermotif simetris         & $480 \times 640 \times 3$ \\
+    3  & \texttt{citra\_03.jpg} & Kemeja batik bertekstur kecil rapat          & $480 \times 640 \times 3$ \\
+    4  & \texttt{citra\_04.jpg} & Kain batik berpola geometris \textit{chevron} & $480 \times 640 \times 3$ \\
+    5  & \texttt{citra\_05.jpg} & Kain batik bermotif organik kontras          & $480 \times 640 \times 3$ \\
+    6  & \texttt{citra\_06.jpg} & Kain batik bermotif parang diagonal          & $480 \times 640 \times 3$ \\
+    7  & \texttt{citra\_07.jpg} & Kain batik berpola belah ketupat             & $480 \times 640 \times 3$ \\
+    8  & \texttt{citra\_08.jpg} & Kain batik bermotif flora berlatar kisi      & $480 \times 640 \times 3$ \\
+    9  & \texttt{citra\_09.jpg} & Kain batik bermotif bunga berlatar titik     & $481 \times 640 \times 3$ \\
+    10 & \texttt{citra\_10.jpg} & Kain batik bermotif lengkung garis putih     & $481 \times 640 \times 3$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\subsection{Skenario Penambahan Derau}
+Setiap citra dari 10 foto uji diberi empat tipe derau pada tiga tingkat gangguan (Rendah, Sedang, dan Tinggi). Total citra berderau yang terbentuk adalah $10 \times 4 \times 3 = 120$ citra. Pembangkitan bilangan acak dikunci menggunakan \texttt{SEED = 144}, yang berasal dari gabungan dua digit terakhir NPM kedua mahasiswa penyusun (\texttt{01} dari \texttt{2255061001} dan \texttt{44} dari \texttt{2215061044} membentuk angka \texttt{0144}), agar hasil eksperimen bersifat deterministik dan dapat direproduksi.
+
+Untuk derau \textit{Gaussian}, \textit{Poisson}, dan \textit{speckle}, derau dibangkitkan pada seluruh tiga kanal warna secara independen, lalu dipotong pada rentang $[0, 255]$ sebagai tipe \texttt{uint8}. Khusus derau \textit{salt and pepper}, peta posisi impuls 2D dibangkitkan terlebih dahulu sehingga piksel rusak berubah menjadi titik putih murni $[255, 255, 255]$ atau hitam murni $[0, 0, 0]$. Untuk derau \textit{Poisson}, nilai piksel dinormalisasi ke $[0, 1]$, dikalikan faktor laju foton $\lambda_{\text{skala}}$, disampel dari sebaran $\mathcal{P}\bigl((f/255)\,\lambda_{\text{skala}}\bigr)$, lalu dikembalikan ke skala $[0, 255]$. Parameter lengkap tiap derau tercantum pada Tabel~\ref{tab:parameter_noise}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Konfigurasi parameter empat tipe derau pada tiga tingkat intensitas}
+  \label{tab:parameter_noise}
+  \singlespacing\small\setlength{\tabcolsep}{5pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}llll@{}}
+    \toprule
+    \textbf{Tipe Derau} & \textbf{Level Rendah} & \textbf{Level Sedang} & \textbf{Level Tinggi} \\
+    \midrule
+    \textit{Gaussian} & $\sigma = 10$ & $\sigma = 25$ & $\sigma = 45$ \\
+    \textit{Salt \& Pepper} & $P = 2\%$ ($P_s = P_p = 1\%$) & $P = 6\%$ ($P_s = P_p = 3\%$) & $P = 12\%$ ($P_s = P_p = 6\%$) \\
+    \textit{Poisson} & $\lambda_{\text{skala}} = 200$ & $\lambda_{\text{skala}} = 50$ & $\lambda_{\text{skala}} = 15$ \\
+    \textit{Speckle} & $\sigma^2 = 0{,}01$ ($\sigma = 0{,}10$) & $\sigma^2 = 0{,}05$ ($\sigma \approx 0{,}22$) & $\sigma^2 = 0{,}15$ ($\sigma \approx 0{,}39$) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\subsection{Skenario Restorasi dan Evaluasi}
+Keempat metode filter dijalankan pada seluruh 120 citra berderau dengan memproses setiap kanal warna (R, G, B) secara terpisah pada ukuran jendela $3\times3$ dan $5\times5$, sehingga menghasilkan $120 \times 4 \times 2 = 960$ citra restorasi:
+\begin{enumerate}[leftmargin=1.5cm,topsep=4pt,itemsep=2pt]
+  \item \textbf{Filter \textit{Median}}: memakai \texttt{scipy.ndimage.median\_filter} per kanal dengan \texttt{size} $\in \{3, 5\}$.
+  \item \textbf{Filter \textit{Maksimum}}: memakai \texttt{scipy.ndimage.maximum\_filter} per kanal dengan \texttt{size} $\in \{3, 5\}$.
+  \item \textbf{Filter \textit{Minimum}}: memakai \texttt{scipy.ndimage.minimum\_filter} per kanal dengan \texttt{size} $\in \{3, 5\}$.
+  \item \textbf{Filter \textit{Wiener}}: memakai \texttt{scipy.signal.wiener} per kanal bertipe \texttt{float64} dengan \texttt{mysize} $\in \{(3, 3), (5, 5)\}$ dan estimasi varians derau otomatis, lalu hasilnya dipotong ke $[0, 255]$.
+\end{enumerate}
+
+Nilai MSE setiap citra restorasi dihitung terhadap citra warna asli menggunakan Persamaan~\eqref{eq:mse}, lalu dibandingkan dengan MSE awal citra berderau. Seluruh data per citra, rekapitulasi per skenario, dan ringkasan agregat diekspor ke dalam berkas CSV di folder keluaran.
+
+% =========================================================================
+% BAB IV. HASIL DAN PEMBAHASAN
+% =========================================================================
+\bab{HASIL DAN PEMBAHASAN}
+
+\subsection{Hasil Akuisisi 10 Citra}
+Kesepuluh citra uji berwarna RGB 8-bit dalam ukuran aslinya ($480 \times 640$ dan $481 \times 640$ piksel) ditampilkan pada Gambar~\ref{fig:akuisisi_10}. Gambar \texttt{citra\_01} menampilkan kemeja batik berwarna terang dengan motif burung di sisi tengah dan bidang putih polos yang luas, sedangkan \texttt{citra\_02} hingga \texttt{citra\_10} didominasi kain dan kemeja batik berwarna gelap hingga cerah dengan pola bertekstur kecil yang rapat.
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/01_akuisisi_10_citra.png}{0.96\textwidth}{Montase 10 citra uji berwarna RGB 8-bit hasil akuisisi}
+  \caption{Hasil akuisisi 10 citra uji (\texttt{citra\_01} sampai \texttt{citra\_10}) dalam format warna RGB 8-bit asli.}
+  \label{fig:akuisisi_10}
+\end{figure}
+
+\subsection{Contoh Citra Asli dan Citra Berderau}
+Sebagai ilustrasi langsung pengaruh keempat tipe derau pada citra berwarna, digunakan sampel \texttt{citra\_01}. Gambar~\ref{fig:asli_vs_4_noise} membandingkan citra asli dengan empat tipe derau pada tingkat Sedang, sedangkan Gambar~\ref{fig:noise_3_level} memperlihatkan perkembangan kerusakan dari tingkat Rendah hingga Tinggi.
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/02_contoh_asli_vs_4_noise.png}{0.96\textwidth}{Perbandingan 1 citra asli dengan 4 tipe derau pada tingkat sedang}
+  \caption{Perbandingan citra warna asli \texttt{citra\_01} dengan empat tipe derau (\textit{Gaussian}, \textit{salt and pepper}, \textit{Poisson}, dan \textit{speckle}) pada tingkat intensitas sedang.}
+  \label{fig:asli_vs_4_noise}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/03_contoh_noise_berbagai_level.png}{0.96\textwidth}{Perkembangan keempat tipe derau pada tingkat rendah, sedang, dan tinggi}
+  \caption{Perbandingan degradasi empat tipe derau pada tingkat intensitas rendah, sedang, dan tinggi pada sampel berwarna \texttt{citra\_01}.}
+  \label{fig:noise_3_level}
+\end{figure}
+
+Pada Gambar~\ref{fig:asli_vs_4_noise}, tampak perbedaan khas antar tipe derau. Derau \textit{Gaussian} ($\sigma = 25$, MSE $= 617{,}6$) menyebarkan bintik warna acak halus di seluruh bagian citra. Derau \textit{salt and pepper} ($P = 6\%$, MSE $= 1113{,}9$) memunculkan titik putih dan hitam tajam yang sangat kontras. Derau \textit{Poisson} ($\lambda_{\text{skala}} = 50$, MSE $= 648{,}5$) menimbulkan butiran halus yang lebih terlihat pada bidang kemeja terang. Adapun derau \textit{speckle} ($\sigma^2 = 0{,}05$, MSE $= 910{,}1$) menghasilkan butiran pekat pada bidang putih terang tetapi hampir tidak tampak pada sudut gelap atas, sesuai sifat multiplikatif pada Persamaan~\eqref{eq:speckle_lee}~\cite{lee1980}.
+
+\subsection{Perbandingan Visual Seluruh 10 Citra}
+Untuk mengamati konsistensi hasil restorasi pada seluruh objek uji, Gambar~\ref{fig:grid_c01} hingga Gambar~\ref{fig:grid_c10} menampilkan perbandingan visual semua 10 citra satu per satu. Setiap gambar disusun dalam kisi empat baris tipe derau (\textit{Gaussian}, \textit{Salt \& Pepper}, \textit{Poisson}, dan \textit{Speckle}) dan enam kolom (\textit{Asli}, \textit{Ber-noise}, \textit{Median}, \textit{Maksimum}, \textit{Minimum}, dan \textit{Wiener}). Citra asli diulang pada kolom pertama tiap baris agar perbandingan warna dan ketajaman motif dapat dilihat secara langsung. Seluruh kisi pada subbab ini menggunakan irisan representatif tingkat derau **Sedang** dan ukuran jendela **$5\times5$**, sedangkan perbandingan jendela $3\times3$ dan $5\times5$ dibahas pada subbab berikutnya.
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_01.png}{Perbandingan citra\_01.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_01.jpg}.}
+  \label{fig:grid_c01}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_02.png}{Perbandingan citra\_02.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_02.jpg}.}
+  \label{fig:grid_c02}
+\end{figure}
+\clearpage
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_03.png}{Perbandingan citra\_03.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_03.jpg}.}
+  \label{fig:grid_c03}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_04.png}{Perbandingan citra\_04.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_04.jpg}.}
+  \label{fig:grid_c04}
+\end{figure}
+\clearpage
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_05.png}{Perbandingan citra\_05.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_05.jpg}.}
+  \label{fig:grid_c05}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_06.png}{Perbandingan citra\_06.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_06.jpg}.}
+  \label{fig:grid_c06}
+\end{figure}
+\clearpage
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_07.png}{Perbandingan citra\_07.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_07.jpg}.}
+  \label{fig:grid_c07}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_08.png}{Perbandingan citra\_08.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_08.jpg}.}
+  \label{fig:grid_c08}
+\end{figure}
+\clearpage
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_09.png}{Perbandingan citra\_09.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_09.jpg}.}
+  \label{fig:grid_c09}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \gambargridcitra{hasil_restorasi/07_perbandingan_citra_10.png}{Perbandingan citra\_10.jpg}
+  \caption{Perbandingan semua tipe derau tingkat sedang dan hasil restorasi jendela $5\times5$ untuk \texttt{citra\_10.jpg}.}
+  \label{fig:grid_c10}
+\end{figure}
+\clearpage
+
+Dari kesepuluh kisi perbandingan warna pada Gambar~\ref{fig:grid_c01} sampai Gambar~\ref{fig:grid_c10}, terlihat pola perilaku visual yang konsisten di seluruh citra batik:
+\begin{enumerate}[leftmargin=1.3cm,topsep=4pt,itemsep=4pt]
+  \item \textbf{Derau \textit{Gaussian}, \textit{Poisson}, dan \textit{Speckle}}: Filter \textit{Wiener} menjaga warna asli kain serta kejelasan garis motif batik lebih baik dibandingkan filter lain, sementara filter \textit{median} mulai sedikit melunakkan tekstur halus pada jendela $5\times5$.
+  \item \textbf{Derau \textit{Salt and Pepper}}: Filter \textit{median} menghilangkan seluruh titik hitam dan putih ekstrem di semua 10 citra tanpa meninggalkan noda abu-abu, sedangkan filter \textit{Wiener} menyebarkan titik impuls menjadi bercak kabur.
+  \item \textbf{Efek Artefak Warna pada Filter \textit{Maksimum} dan \textit{Minimum}}: Karena beroperasi terpisah pada kanal R, G, dan B, filter \textit{maksimum} menyebabkan seluruh gambar tampak sangat pucat atau memutih dan memunculkan bintik warna pastel terang pada kain polos (\texttt{citra\_01}), sedangkan pada \textit{salt and pepper} terbentuk blok putih besar yang menutupi motif. Sebaliknya, filter \textit{minimum} menggelapkan keseluruhan warna gambar hingga detail motif gelap (\texttt{citra\_02}, \texttt{citra\_05}) tenggelam dan memunculkan bintik warna kusam serta blok hitam masif.
+\end{enumerate}
+
+\subsection{Perbandingan Ukuran Jendela \texorpdfstring{$3\times3$}{3x3} dan \texorpdfstring{$5\times5$}{5x5}}
+Untuk melihat perbedaan hasil antara jendela $3\times3$ dan $5\times5$ secara lebih rinci, Gambar~\ref{fig:comp_gaussian} hingga Gambar~\ref{fig:comp_speckle} menyajikan perbandingan langsung pada sampel \texttt{citra\_01} (tingkat Sedang) beserta nilai MSE masing-masing.
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/04_perbandingan_gaussian.png}{0.96\textwidth}{Perbandingan jendela 3x3 dan 5x5 pada derau Gaussian}
+  \caption{Perbandingan citra berderau \textit{Gaussian} tingkat sedang pada \texttt{citra\_01} dengan hasil restorasi jendela $3\times3$ dan $5\times5$.}
+  \label{fig:comp_gaussian}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/04_perbandingan_salt_pepper.png}{0.96\textwidth}{Perbandingan jendela 3x3 dan 5x5 pada derau Salt and Pepper}
+  \caption{Perbandingan citra berderau \textit{salt and pepper} tingkat sedang pada \texttt{citra\_01} dengan hasil restorasi jendela $3\times3$ dan $5\times5$.}
+  \label{fig:comp_saltpepper}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/04_perbandingan_poisson.png}{0.96\textwidth}{Perbandingan jendela 3x3 dan 5x5 pada derau Poisson}
+  \caption{Perbandingan citra berderau \textit{Poisson} tingkat sedang pada \texttt{citra\_01} dengan hasil restorasi jendela $3\times3$ dan $5\times5$.}
+  \label{fig:comp_poisson}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/04_perbandingan_speckle.png}{0.96\textwidth}{Perbandingan jendela 3x3 dan 5x5 pada derau Speckle}
+  \caption{Perbandingan citra berderau \textit{speckle} tingkat sedang pada \texttt{citra\_01} dengan hasil restorasi jendela $3\times3$ dan $5\times5$.}
+  \label{fig:comp_speckle}
+\end{figure}
+
+Pada sampel \texttt{citra\_01} yang berbidang putih polos luas, memperbesar jendela dari $3\times3$ ke $5\times5$ menekan MSE lebih jauh untuk derau kontinu (\textit{Gaussian} \textit{Wiener}: $137{,}5 \rightarrow 103{,}1$; \textit{Poisson} \textit{Wiener}: $159{,}1 \rightarrow 114{,}9$; \textit{speckle} \textit{median}: $211{,}0 \rightarrow 153{,}4$ dan \textit{Wiener}: $246{,}6 \rightarrow 171{,}4$). Namun, pada \textit{salt and pepper}, jendela $3\times3$ pada filter \textit{median} sudah sangat bersih (MSE $= 50{,}6$), sedangkan jendela $5\times5$ justru menaikkan MSE menjadi $84{,}6$ karena mulai mengaburkan garis kerah kemeja dan detail motif burung. Selain itu, pada filter \textit{maksimum} dan \textit{minimum}, pergeseran warna menjadi dua kali lebih berat pada jendela $5\times5$ (MSE melampaui $10\,100$ pada \textit{salt and pepper}).
+
+\subsection{Analisis Kuantitatif Nilai MSE}
+Ringkasan agregat rata-rata nilai MSE lintas seluruh 10 citra, 3 tingkat derau, dan 2 ukuran jendela disajikan pada Tabel~\ref{tab:rekap_agregat}, sedangkan rincian lengkap rata-rata MSE dan simpangan baku untuk setiap kombinasi tipe derau, tingkat gangguan, filter, dan ukuran jendela ditampilkan pada Tabel~\ref{tab:rekap_mse}. Data rinci seluruh 960 percobaan tersedia pada berkas CSV pendamping (\texttt{hasil\_mse\_lengkap.csv} dan \texttt{ringkasan\_mse.csv}). Grafik perbandingan MSE pada tingkat Sedang dan tren lintas level ditampilkan pada Gambar~\ref{fig:grafik_mse_noise} dan Gambar~\ref{fig:grafik_mse_level}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Ringkasan nilai rata-rata MSE agregat lintas 10 citra, 3 tingkat derau, dan 2 ukuran jendela}
+  \label{tab:rekap_agregat}
+  \singlespacing\small\setlength{\tabcolsep}{5pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}lrrrrc@{}}
+    \toprule
+    \textbf{Tipe Derau} & \textbf{Median} & \textbf{Maksimum} & \textbf{Minimum} & \textbf{Wiener} & \textbf{MSE Terendah} \\
+    \midrule
+    \textit{Gaussian}      & $689{,}75$ & $6337{,}81$  & $5157{,}00$ & $\mathbf{499{,}36}$ & \textbf{Wiener} \\
+    \textit{Salt \& Pepper} & $\mathbf{598{,}63}$ & $11648{,}29$ & $7420{,}47$ & $796{,}69$ & \textbf{Median} \\
+    \textit{Poisson}       & $699{,}37$ & $6473{,}05$  & $4756{,}01$ & $\mathbf{494{,}30}$ & \textbf{Wiener} \\
+    \textit{Speckle}       & $723{,}99$ & $6636{,}40$  & $5308{,}73$ & $\mathbf{552{,}22}$ & \textbf{Wiener} \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Rekapitulasi lengkap nilai rata-rata MSE $\pm$ simpangan baku pada 10 citra uji RGB untuk seluruh skenario (nilai bercetak tebal menandai filter terbaik pada tiap skenario)}
+  \label{tab:rekap_mse}
+  \singlespacing\footnotesize\setlength{\tabcolsep}{4pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}llcccccc@{}}
+    \toprule
+    \textbf{Tipe Derau} & \textbf{Level} & \textbf{Tanpa Filter} & \textbf{Jendela} & \textbf{Median} & \textbf{Maksimum} & \textbf{Minimum} & \textbf{Wiener} \\
+    \midrule
+    \textit{Gaussian} & Rendah ($\sigma=10$) & $99{,}0$ & $3\times3$ & $425{,}2 \pm 278{,}3$ & $2791{,}2 \pm 1502{,}1$ & $2344{,}9 \pm 981{,}3$ & $\mathbf{276{,}5 \pm 190{,}8}$ \\
+     &  &  & $5\times5$ & $734{,}8 \pm 428{,}8$ & $5089{,}2 \pm 2621{,}1$ & $4060{,}7 \pm 1417{,}0$ & $463{,}7 \pm 305{,}4$ \\
+     & Sedang ($\sigma=25$) & $590{,}3$ & $3\times3$ & $535{,}9 \pm 279{,}0$ & $4086{,}0 \pm 1439{,}9$ & $3561{,}5 \pm 1104{,}1$ & $\mathbf{384{,}0 \pm 190{,}5}$ \\
+     &  &  & $5\times5$ & $773{,}7 \pm 420{,}1$ & $7333{,}0 \pm 2538{,}4$ & $6052{,}7 \pm 1655{,}3$ & $546{,}3 \pm 306{,}0$ \\
+     & Tinggi ($\sigma=45$) & $1743{,}7$ & $3\times3$ & $789{,}3 \pm 291{,}1$ & $7014{,}5 \pm 1246{,}2$ & $5845{,}7 \pm 1304{,}7$ & $\mathbf{625{,}3 \pm 190{,}1}$ \\
+     &  &  & $5\times5$ & $879{,}6 \pm 416{,}4$ & $11713{,}1 \pm 2138{,}1$ & $9076{,}5 \pm 1870{,}5$ & $700{,}4 \pm 312{,}7$ \\
+    \midrule
+    \textit{Salt \& Pepper} & Rendah ($2\%$) & $405{,}4$ & $3\times3$ & $\mathbf{412{,}7 \pm 287{,}0}$ & $4458{,}5 \pm 1400{,}4$ & $3186{,}5 \pm 893{,}7$ & $520{,}0 \pm 159{,}0$ \\
+     &  &  & $5\times5$ & $735{,}9 \pm 434{,}4$ & $9084{,}7 \pm 2269{,}5$ & $6075{,}6 \pm 1124{,}0$ & $583{,}2 \pm 283{,}7$ \\
+     & Sedang ($6\%$) & $1218{,}7$ & $3\times3$ & $\mathbf{438{,}7 \pm 297{,}5}$ & $7932{,}8 \pm 1537{,}6$ & $5179{,}7 \pm 874{,}9$ & $840{,}2 \pm 149{,}9$ \\
+     &  &  & $5\times5$ & $747{,}7 \pm 438{,}1$ & $15522{,}1 \pm 2784{,}3$ & $9703{,}4 \pm 1231{,}8$ & $757{,}1 \pm 287{,}6$ \\
+     & Tinggi ($12\%$) & $2425{,}3$ & $3\times3$ & $\mathbf{488{,}5 \pm 318{,}4}$ & $12134{,}2 \pm 2118{,}5$ & $7646{,}6 \pm 1087{,}4$ & $1129{,}3 \pm 171{,}3$ \\
+     &  &  & $5\times5$ & $768{,}1 \pm 444{,}2$ & $20757{,}5 \pm 3740{,}1$ & $12731{,}0 \pm 1743{,}1$ & $950{,}4 \pm 303{,}9$ \\
+    \midrule
+    \textit{Poisson} & Rendah ($\lambda=200$) & $136{,}0$ & $3\times3$ & $434{,}5 \pm 280{,}1$ & $2990{,}0 \pm 1532{,}7$ & $2351{,}4 \pm 952{,}4$ & $\mathbf{284{,}5 \pm 190{,}2}$ \\
+     &  &  & $5\times5$ & $740{,}2 \pm 430{,}7$ & $5557{,}8 \pm 2709{,}4$ & $3969{,}9 \pm 1334{,}4$ & $469{,}6 \pm 305{,}2$ \\
+     & Sedang ($\lambda=50$) & $525{,}4$ & $3\times3$ & $526{,}9 \pm 285{,}0$ & $4143{,}6 \pm 1526{,}4$ & $3185{,}9 \pm 943{,}5$ & $\mathbf{374{,}0 \pm 186{,}6}$ \\
+     &  &  & $5\times5$ & $779{,}1 \pm 429{,}1$ & $7674{,}0 \pm 2705{,}2$ & $5230{,}0 \pm 1311{,}4$ & $534{,}5 \pm 303{,}9$ \\
+     & Tinggi ($\lambda=15$) & $1609{,}8$ & $3\times3$ & $794{,}9 \pm 301{,}9$ & $6757{,}6 \pm 1518{,}0$ & $5467{,}7 \pm 1001{,}5$ & $\mathbf{616{,}2 \pm 184{,}9}$ \\
+     &  &  & $5\times5$ & $920{,}7 \pm 433{,}6$ & $11715{,}3 \pm 2554{,}2$ & $8331{,}1 \pm 1375{,}7$ & $686{,}9 \pm 309{,}2$ \\
+    \midrule
+    \textit{Speckle} & Rendah ($\sigma^2=0{,}01$) & $147{,}9$ & $3\times3$ & $438{,}2 \pm 282{,}0$ & $3071{,}4 \pm 1565{,}5$ & $2325{,}7 \pm 914{,}4$ & $\mathbf{288{,}8 \pm 189{,}5}$ \\
+     &  &  & $5\times5$ & $743{,}5 \pm 432{,}6$ & $5766{,}6 \pm 2804{,}7$ & $3864{,}9 \pm 1259{,}5$ & $472{,}8 \pm 304{,}8$ \\
+     & Sedang ($\sigma^2=0{,}05$) & $686{,}2$ & $3\times3$ & $569{,}2 \pm 291{,}6$ & $4514{,}4 \pm 1604{,}5$ & $3517{,}8 \pm 807{,}6$ & $\mathbf{431{,}1 \pm 177{,}1}$ \\
+     &  &  & $5\times5$ & $808{,}4 \pm 439{,}2$ & $8360{,}4 \pm 2885{,}8$ & $5547{,}3 \pm 1041{,}6$ & $572{,}3 \pm 300{,}1$ \\
+     & Tinggi ($\sigma^2=0{,}15$) & $1849{,}8$ & $3\times3$ & $834{,}8 \pm 306{,}0$ & $6622{,}6 \pm 1711{,}4$ & $6641{,}0 \pm 951{,}9$ & $\mathbf{758{,}6 \pm 171{,}2}$ \\
+     &  &  & $5\times5$ & $949{,}8 \pm 453{,}8$ & $11483{,}0 \pm 2946{,}2$ & $9955{,}7 \pm 1333{,}0$ & $789{,}6 \pm 296{,}7$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/05_grafik_mse_per_noise.png}{0.96\textwidth}{Grafik perbandingan rata-rata MSE keempat filter pada tingkat sedang untuk tiap tipe derau}
+  \caption{Perbandingan nilai rata-rata MSE dan simpangan baku pada empat tipe derau tingkat sedang untuk filter \textit{median}, \textit{maksimum}, \textit{minimum}, dan \textit{Wiener} pada jendela $3\times3$ dan $5\times5$.}
+  \label{fig:grafik_mse_noise}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \gambarhasil{hasil_restorasi/06_grafik_mse_lintas_level.png}{0.96\textwidth}{Kurva tren nilai MSE lintas tingkat intensitas rendah, sedang, dan tinggi}
+  \caption{Kurva perkembangan nilai rata-rata MSE terhadap peningkatan tingkat keparahan derau (rendah, sedang, dan tinggi) untuk tiap metode restorasi dan ukuran jendela.}
+  \label{fig:grafik_mse_level}
+\end{figure}
+
+Dari Tabel~\ref{tab:rekap_agregat}, Tabel~\ref{tab:rekap_mse}, serta Gambar~\ref{fig:grafik_mse_noise} dan~\ref{fig:grafik_mse_level}, diperoleh empat temuan utama:
+\begin{enumerate}[leftmargin=1.3cm,topsep=4pt,itemsep=4pt]
+  \item \textbf{Dominasi Filter \textit{Median} pada Derau Impulsif}: Secara agregat pada Tabel~\ref{tab:rekap_agregat}, filter \textit{median} unggul telak pada \textit{salt and pepper} ($598{,}63$). Pada Tabel~\ref{tab:rekap_mse}, jendela $3\times3$ menurunkan MSE dari $1218{,}7$ menjadi $438{,}7$ ($64{,}00\%$) pada level Sedang dan dari $2425{,}3$ menjadi $488{,}5$ ($79{,}86\%$) pada level Tinggi. Nilai MSE filter \textit{Wiener} masih hampir dua kali lipat lebih tinggi dari \textit{median} $3\times3$.
+  \item \textbf{Keunggulan Filter \textit{Wiener} pada Derau \textit{Gaussian}, \textit{Poisson}, dan \textit{Speckle}}: Secara agregat maupun per level Sedang dan Tinggi, filter \textit{Wiener} $3\times3$ mencapai MSE terendah di ketiga tipe derau tersebut ($499{,}36$, $494{,}30$, dan $552{,}22$ pada Tabel~\ref{tab:rekap_agregat}). Pada level Tinggi, \textit{Wiener} $3\times3$ menurunkan MSE sebesar $64{,}14\%$ pada \textit{Gaussian} ($625{,}3$), $61{,}72\%$ pada \textit{Poisson} ($616{,}2$), dan $58{,}99\%$ pada \textit{speckle} ($758{,}6$). Adaptasi varians lokal Persamaan~\eqref{eq:wiener_adaptif} lebih menjaga motif halus dan warna pada \texttt{citra\_02} hingga \texttt{citra\_10}.
+  \item \textbf{Kenaikan MSE pada Level Rendah dan Keunggulan Jendela $3\times3$}: Pada level Rendah untuk \textit{Gaussian} ($99{,}0$), \textit{Poisson} ($136{,}0$), dan \textit{Speckle} ($147{,}9$), semua filter justru menghasilkan MSE lebih tinggi daripada citra berderau awal ($276{,}5$ sampai $288{,}8$ untuk \textit{Wiener} $3\times3$), bahkan pada \textit{salt and pepper} $2\%$ selisihnya sangat tipis ($412{,}7$ dibanding $405{,}4$). Penyebabnya adalah banyaknya detail warna dan tekstur rapat pada kain batik sehingga penyaringan mengaburkan detail asli melebihi gangguan derau ringan (\textit{over-smoothing}). Oleh karena itu pula, jendela $3\times3$ selalu mengalahkan $5\times5$ pada filter terbaik di seluruh 12 skenario, sejalan dengan temuan Lee~\cite{lee1980}.
+  \item \textbf{Kegagalan Filter \textit{Maksimum} dan \textit{Minimum}}: Pada seluruh skenario citra RGB, filter \textit{maksimum} dan \textit{minimum} mencatat MSE tertinggi ($4756{,}01$ hingga $11648{,}29$ secara agregat dan mencapai $20757{,}5$ pada \textit{salt and pepper} Tinggi) karena pergeseran intensitas dan artefak warna ekstrem di seluruh piksel~\cite{gonzalez2018}.
+\end{enumerate}
+
+Rekomendasi pemilihan filter dan ukuran jendela berdasarkan hasil pengujian 10 citra RGB dirangkum pada Tabel~\ref{tab:rekomendasi_filter}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Rekomendasi pemilihan filter dan ukuran jendela berdasarkan hasil eksperimen pada 10 citra RGB}
+  \label{tab:rekomendasi_filter}
+  \singlespacing\small\setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{4.5cm}@{}}
+    \toprule
+    \textbf{Tipe Derau} & \textbf{Filter Paling Sesuai} & \textbf{Rekomendasi Jendela} & \textbf{Alasan Teknis dan Empiris} \\
+    \midrule
+    \textit{Gaussian} & \textit{Wiener} (alternatif: \textit{Median}) & $3\times3$ (level sedang dan tinggi) & Kriteria MMSE adaptif menurunkan MSE hingga $64{,}14\%$ sembari menjaga tepi dan warna \\
+    \addlinespace[4pt]
+    \textit{Salt \& Pepper} & \textit{Median} & $3\times3$ (unggul di level $2\%$ sampai $12\%$) & Statistik urutan membuang piksel $0$ dan $255$ dengan penurunan MSE hingga $79{,}86\%$ \\
+    \addlinespace[4pt]
+    \textit{Poisson} & \textit{Wiener} (alternatif: \textit{Median}) & $3\times3$ (level sedang dan tinggi) & Adaptasi lokal mengikuti varians bergantung sinyal dan menekan MSE hingga $61{,}72\%$ \\
+    \addlinespace[4pt]
+    \textit{Speckle} & \textit{Wiener} (alternatif: \textit{Median}) & $3\times3$ ($5\times5$ hanya di bidang polos) & Penyesuaian varians lokal mengurangi MSE hingga $58{,}99\%$ tanpa mengaburkan motif rapat \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% =========================================================================
+% BAB V. SIMPULAN DAN SARAN
+% =========================================================================
+\bab{SIMPULAN DAN SARAN}
+
+\subsection{Simpulan}
+Berdasarkan teori dan hasil pengujian 960 skenario restorasi pada 10 foto batik berwarna RGB 8-bit dengan \texttt{SEED = 144}, dapat disimpulkan tiga hal utama:
+\begin{enumerate}[leftmargin=1.5cm,topsep=4pt,itemsep=3pt]
+  \item Keempat tipe derau memberi dampak yang berbeda: \textit{Gaussian} menyebarkan bintik warna acak merata, \textit{salt and pepper} memunculkan titik hitam-putih tajam ($0$ dan $255$), \textit{Poisson} bervariasi mengikuti kecerahan sinyal, dan \textit{speckle} menimbulkan butiran paling kuat pada area terang.
+  \item Tidak ada satu filter yang unggul untuk semua tipe derau. Filter \textit{median} paling efektif meredam \textit{salt and pepper} (penurunan MSE hingga $79{,}86\%$), sedangkan filter \textit{Wiener} per kanal paling unggul pada derau \textit{Gaussian}, \textit{Poisson}, dan \textit{speckle} tingkat sedang hingga tinggi (penurunan MSE $58{,}99\%$ sampai $64{,}14\%$). Filter \textit{maksimum} dan \textit{minimum} tidak sesuai untuk keempat derau karena memicu pergeseran warna dan kecerahan ekstrem.
+  \item Pada citra berwarna bermotif rapat seperti kain batik, ukuran jendela $3\times3$ selalu menghasilkan MSE rata-rata lebih rendah daripada $5\times5$ karena mengurangi efek kabur pada tekstur halus. Selain itu, penyaringan pada derau tingkat rendah justru meningkatkan MSE karena pengaburan detail asli melebihi gangguan derau yang teredam, sehingga nilai MSE perlu selalu dibaca bersama pengamatan visual.
+\end{enumerate}
+
+\subsection{Saran}
+Untuk penelitian selanjutnya, disarankan beberapa pengembangan berikut:
+\begin{enumerate}[leftmargin=1.5cm,topsep=4pt,itemsep=3pt]
+  \item Menambahkan metrik kualitas persepsi warna seperti \textit{Peak Signal-to-Noise Ratio} (PSNR) dan \textit{Structural Similarity Index Measure} (SSIM) untuk melengkapi penilaian MSE.
+  \item Menguji pemrosesan pada ruang warna berbasis luminansi dan krominansi (seperti YCbCr atau CIELAB) dibandingkan penyaringan langsung per kanal RGB guna menekan artefak warna.
+  \item Membandingkan filter \textit{Wiener} standar dengan filter Lee multiplikatif untuk derau \textit{speckle}~\cite{lee1980} serta transformasi Anscombe sebelum penapisan untuk derau \textit{Poisson}.
+\end{enumerate}
+
+% =========================================================================
+% DAFTAR PUSTAKA (Gaya IEEE)
+% =========================================================================
+\clearpage
+\thispagestyle{empty}
+\section*{DAFTAR PUSTAKA}
+\addcontentsline{toc}{section}{DAFTAR PUSTAKA}
+
+{\renewcommand{\section}[2]{}%
+\begin{thebibliography}{9}
+\singlespacing
+\setlength{\itemsep}{8pt}
+\setlength{\parsep}{0pt}
+
+\bibitem{gonzalez2018}
+R.~C. Gonzalez and R.~E. Woods, \textit{Digital Image Processing}, 4th~ed., Global Edition. Harlow, U.K.: Pearson Education Limited, 2018.
+
+\bibitem{foi2007}
+A.~Foi, M.~Trimeche, V.~Katkovnik, and K.~Egiazarian, ``Practical Poissonian-Gaussian noise modeling and fitting for single-image raw-data,'' \textit{IEEE Trans. Image Process.}, manuscript TIP-03364-2007-FINAL, 18~pp., 2007.
+
+\bibitem{szeliski2010}
+R.~Szeliski, \textit{Computer Vision: Algorithms and Applications}. London, U.K.: Springer, 2010.
+
+\bibitem{lee1980}
+J.-S. Lee, ``Digital image enhancement and noise filtering by use of local statistics,'' \textit{IEEE Trans. Pattern Anal. Mach. Intell.}, vol. PAMI-2, no.~2, pp. 165--168, Mar. 1980.
+
+\bibitem{lim1990}
+J.~S. Lim, \textit{Two-Dimensional Signal and Image Processing}. Englewood Cliffs, NJ, USA: Prentice Hall, 1990.
+
+\bibitem{virtanen2020}
+P.~Virtanen \textit{et al.}, ``SciPy 1.0: Fundamental algorithms for scientific computing in Python,'' \textit{Nature Methods}, vol.~17, pp. 261--272, 2020.
+
+\bibitem{vanderwalt2014}
+S.~van der Walt \textit{et al.}, ``scikit-image: Image processing in Python,'' \textit{PeerJ}, vol.~2, p.~e453, 2014.
+
+\end{thebibliography}}
+
+\end{document}

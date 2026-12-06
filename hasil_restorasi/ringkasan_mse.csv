@@ -1,0 +1,97 @@
+noise,level,filter,window,mean_mse_noisy,mean_mse_restored,std_mse_restored,penurunan_mse_pct
+Gaussian,Rendah,Median,3x3,98.9917,425.1506,278.3199,-329.48
+Gaussian,Rendah,Median,5x5,98.9917,734.7828,428.8425,-642.27
+Gaussian,Rendah,Maksimum,3x3,98.9917,2791.1768,1502.0673,-2719.61
+Gaussian,Rendah,Maksimum,5x5,98.9917,5089.2145,2621.1349,-5041.05
+Gaussian,Rendah,Minimum,3x3,98.9917,2344.8677,981.2946,-2268.75
+Gaussian,Rendah,Minimum,5x5,98.9917,4060.7029,1417.0195,-4002.06
+Gaussian,Rendah,Wiener,3x3,98.9917,276.4521,190.7643,-179.27
+Gaussian,Rendah,Wiener,5x5,98.9917,463.7085,305.4419,-368.43
+Gaussian,Sedang,Median,3x3,590.2613,535.8836,279.0237,9.21
+Gaussian,Sedang,Median,5x5,590.2613,773.6737,420.0596,-31.07
+Gaussian,Sedang,Maksimum,3x3,590.2613,4085.9891,1439.8613,-592.23
+Gaussian,Sedang,Maksimum,5x5,590.2613,7332.9569,2538.4360,-1142.32
+Gaussian,Sedang,Minimum,3x3,590.2613,3561.5085,1104.1105,-503.38
+Gaussian,Sedang,Minimum,5x5,590.2613,6052.7296,1655.3306,-925.43
+Gaussian,Sedang,Wiener,3x3,590.2613,384.0180,190.5083,34.94
+Gaussian,Sedang,Wiener,5x5,590.2613,546.3020,305.9711,7.45
+Gaussian,Tinggi,Median,3x3,1743.6774,789.3386,291.0833,54.73
+Gaussian,Tinggi,Median,5x5,1743.6774,879.6496,416.4346,49.55
+Gaussian,Tinggi,Maksimum,3x3,1743.6774,7014.4782,1246.2069,-302.28
+Gaussian,Tinggi,Maksimum,5x5,1743.6774,11713.0637,2138.1474,-571.74
+Gaussian,Tinggi,Minimum,3x3,1743.6774,5845.7394,1304.6877,-235.25
+Gaussian,Tinggi,Minimum,5x5,1743.6774,9076.4811,1870.5491,-420.54
+Gaussian,Tinggi,Wiener,3x3,1743.6774,625.2501,190.0960,64.14
+Gaussian,Tinggi,Wiener,5x5,1743.6774,700.4330,312.6827,59.83
+Salt & Pepper,Rendah,Median,3x3,405.4461,412.6708,287.0225,-1.78
+Salt & Pepper,Rendah,Median,5x5,405.4461,735.9293,434.4142,-81.51
+Salt & Pepper,Rendah,Maksimum,3x3,405.4461,4458.4649,1400.3919,-999.64
+Salt & Pepper,Rendah,Maksimum,5x5,405.4461,9084.7499,2269.4710,-2140.68
+Salt & Pepper,Rendah,Minimum,3x3,405.4461,3186.5124,893.7376,-685.93
+Salt & Pepper,Rendah,Minimum,5x5,405.4461,6075.6167,1124.0391,-1398.50
+Salt & Pepper,Rendah,Wiener,3x3,405.4461,520.0142,159.0206,-28.26
+Salt & Pepper,Rendah,Wiener,5x5,405.4461,583.2276,283.6682,-43.85
+Salt & Pepper,Sedang,Median,3x3,1218.7248,438.7426,297.5306,64.00
+Salt & Pepper,Sedang,Median,5x5,1218.7248,747.7494,438.1067,38.64
+Salt & Pepper,Sedang,Maksimum,3x3,1218.7248,7932.8039,1537.5752,-550.91
+Salt & Pepper,Sedang,Maksimum,5x5,1218.7248,15522.0766,2784.3396,-1173.63
+Salt & Pepper,Sedang,Minimum,3x3,1218.7248,5179.7087,874.9054,-325.01
+Salt & Pepper,Sedang,Minimum,5x5,1218.7248,9703.4207,1231.7613,-696.19
+Salt & Pepper,Sedang,Wiener,3x3,1218.7248,840.1518,149.9381,31.06
+Salt & Pepper,Sedang,Wiener,5x5,1218.7248,757.0584,287.6050,37.88
+Salt & Pepper,Tinggi,Median,3x3,2425.2995,488.5489,318.3575,79.86
+Salt & Pepper,Tinggi,Median,5x5,2425.2995,768.1120,444.1848,68.33
+Salt & Pepper,Tinggi,Maksimum,3x3,2425.2995,12134.2020,2118.4775,-400.32
+Salt & Pepper,Tinggi,Maksimum,5x5,2425.2995,20757.4577,3740.1360,-755.87
+Salt & Pepper,Tinggi,Minimum,3x3,2425.2995,7646.6155,1087.3512,-215.29
+Salt & Pepper,Tinggi,Minimum,5x5,2425.2995,12730.9575,1743.1199,-424.92
+Salt & Pepper,Tinggi,Wiener,3x3,2425.2995,1129.3397,171.2946,53.44
+Salt & Pepper,Tinggi,Wiener,5x5,2425.2995,950.3502,303.8789,60.82
+Poisson,Rendah,Median,3x3,136.0200,434.5094,280.0530,-219.45
+Poisson,Rendah,Median,5x5,136.0200,740.1659,430.6811,-444.16
+Poisson,Rendah,Maksimum,3x3,136.0200,2989.9794,1532.6964,-2098.19
+Poisson,Rendah,Maksimum,5x5,136.0200,5557.8487,2709.3816,-3986.05
+Poisson,Rendah,Minimum,3x3,136.0200,2351.4383,952.4497,-1628.74
+Poisson,Rendah,Minimum,5x5,136.0200,3969.9012,1334.4298,-2818.62
+Poisson,Rendah,Wiener,3x3,136.0200,284.5312,190.2160,-109.18
+Poisson,Rendah,Wiener,5x5,136.0200,469.6365,305.1857,-245.27
+Poisson,Sedang,Median,3x3,525.4249,526.8614,285.0207,-0.27
+Poisson,Sedang,Median,5x5,525.4249,779.0548,429.1212,-48.27
+Poisson,Sedang,Maksimum,3x3,525.4249,4143.5755,1526.4118,-688.61
+Poisson,Sedang,Maksimum,5x5,525.4249,7673.9937,2705.2274,-1360.53
+Poisson,Sedang,Minimum,3x3,525.4249,3185.9278,943.5184,-506.35
+Poisson,Sedang,Minimum,5x5,525.4249,5229.9796,1311.3537,-895.38
+Poisson,Sedang,Wiener,3x3,525.4249,374.0028,186.6265,28.82
+Poisson,Sedang,Wiener,5x5,525.4249,534.5334,303.9034,-1.73
+Poisson,Tinggi,Median,3x3,1609.7836,794.9292,301.9252,50.62
+Poisson,Tinggi,Median,5x5,1609.7836,920.7184,433.5809,42.80
+Poisson,Tinggi,Maksimum,3x3,1609.7836,6757.6018,1517.9514,-319.78
+Poisson,Tinggi,Maksimum,5x5,1609.7836,11715.3196,2554.1503,-627.76
+Poisson,Tinggi,Minimum,3x3,1609.7836,5467.7273,1001.4949,-239.66
+Poisson,Tinggi,Minimum,5x5,1609.7836,8331.0674,1375.6993,-417.53
+Poisson,Tinggi,Wiener,3x3,1609.7836,616.1638,184.8918,61.72
+Poisson,Tinggi,Wiener,5x5,1609.7836,686.9037,309.2166,57.33
+Speckle,Rendah,Median,3x3,147.8842,438.2344,281.9537,-196.34
+Speckle,Rendah,Median,5x5,147.8842,743.4746,432.5859,-402.74
+Speckle,Rendah,Maksimum,3x3,147.8842,3071.3680,1565.4584,-1976.87
+Speckle,Rendah,Maksimum,5x5,147.8842,5766.6149,2804.7473,-3799.41
+Speckle,Rendah,Minimum,3x3,147.8842,2325.7136,914.3584,-1472.66
+Speckle,Rendah,Minimum,5x5,147.8842,3864.9067,1259.4767,-2513.47
+Speckle,Rendah,Wiener,3x3,147.8842,288.8406,189.4931,-95.32
+Speckle,Rendah,Wiener,5x5,147.8842,472.8486,304.8498,-219.74
+Speckle,Sedang,Median,3x3,686.1772,569.1860,291.5516,17.05
+Speckle,Sedang,Median,5x5,686.1772,808.4253,439.2477,-17.82
+Speckle,Sedang,Maksimum,3x3,686.1772,4514.4189,1604.5316,-557.91
+Speckle,Sedang,Maksimum,5x5,686.1772,8360.3665,2885.7914,-1118.40
+Speckle,Sedang,Minimum,3x3,686.1772,3517.7646,807.5795,-412.66
+Speckle,Sedang,Minimum,5x5,686.1772,5547.2940,1041.5799,-708.43
+Speckle,Sedang,Wiener,3x3,686.1772,431.1053,177.0821,37.17
+Speckle,Sedang,Wiener,5x5,686.1772,572.2525,300.0503,16.60
+Speckle,Tinggi,Median,3x3,1849.8113,834.8185,306.0097,54.87
+Speckle,Tinggi,Median,5x5,1849.8113,949.7795,453.7678,48.66
+Speckle,Tinggi,Maksimum,3x3,1849.8113,6622.6445,1711.4342,-258.02
+Speckle,Tinggi,Maksimum,5x5,1849.8113,11482.9694,2946.1599,-520.76
+Speckle,Tinggi,Minimum,3x3,1849.8113,6641.0094,951.9330,-259.01
+Speckle,Tinggi,Minimum,5x5,1849.8113,9955.7079,1333.0043,-438.20
+Speckle,Tinggi,Wiener,3x3,1849.8113,758.6389,171.2307,58.99
+Speckle,Tinggi,Wiener,5x5,1849.8113,789.6424,296.7390,57.31

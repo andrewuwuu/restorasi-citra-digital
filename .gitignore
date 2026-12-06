@@ -1,0 +1,16 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex*
+
+# Python / Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Duplicate archive
+hasil_restorasi/hasil_restorasi_lengkap.zip
